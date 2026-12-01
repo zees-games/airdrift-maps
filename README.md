@@ -99,17 +99,21 @@ Maps are GameBanana uploads. They are published under the credited-community-map
 | `bhop_eazy` | 31K4L | https://gamebanana.com/mods/124913 | None stated on the source page |
 | `bhop_eazy_v2` | 31K4L | https://gamebanana.com/mods/124915 | None stated on the source page |
 | `bhop_elate` | biql | https://gamebanana.com/mods/124933 | None stated on the source page |
+| `bhop_eosin` | Aviv | https://gamebanana.com/mods/124954 | CC BY-NC-ND 4.0 |
 | `bhop_epiphany` | wet | https://gamebanana.com/mods/124957 | CC BY-NC-ND 4.0 |
 | `bhop_evolve` | Zyper | https://gamebanana.com/mods/124971 | None stated on the source page |
 | `bhop_exanimo` | WorldspawN, Drouzefa | https://gamebanana.com/mods/369680 | CC BY-NC-ND 4.0 |
 | `bhop_exodus` | Aoki | https://gamebanana.com/mods/124977 | None stated on the source page |
+| `bhop_focus_v2` | BLENDIE | https://gamebanana.com/mods/125048 | CC BY-NC-ND 4.0 |
 | `bhop_forgotten` | sexy but not trying.. | https://gamebanana.com/mods/125063 | CC BY-NC-ND 4.0 |
 | `bhop_freakin` | FreAkin | https://gamebanana.com/mods/125076 | CC BY-NC-ND 4.0 |
 | `bhop_frotinity2` | FlowBhop (stages 1 and 6), Kotzilla (2), muhamadnjak (3), Sonia_ (4), Linirin (5, 7), ampbhop (8) | https://gamebanana.com/mods/125089 | None stated on the source page |
 | `bhop_fur` | Fur (TheFur) | https://gamebanana.com/mods/125103 | None stated on the source page |
 | `bhop_fury` | Dotty | https://gamebanana.com/mods/125105 | CC BY-NC-ND 4.0 |
 | `bhop_fury_2` | Dotty | https://gamebanana.com/mods/125106 | None stated on the source page |
+| `bhop_gigantic_citadel_v3` | teh_grave | https://gamebanana.com/mods/125120 | CC BY-NC-ND 4.0 |
 | `bhop_grove` | Tony Montana | https://gamebanana.com/mods/125167 | None stated on the source page |
+| `bhop_haddock` | HaddocK | https://gamebanana.com/mods/125175 | CC BY-NC-ND 4.0 |
 | `bhop_hellish_dream_css` | Sonia_ | https://gamebanana.com/mods/125200 | CC BY-NC-ND 4.0 |
 | `bhop_interloper` | Tony Montana | https://gamebanana.com/mods/125285 | None stated on the source page |
 | `bhop_japan` | Tony Montana | https://gamebanana.com/mods/125304 | None stated on the source page |
