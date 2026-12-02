@@ -1,5 +1,5 @@
 #!/bin/bash
-# publish_packs.sh --member-of ASSET [--site URL] [--token-file FILE] [--dry-run] id... : stage each map (tools/stage_packs.sh) and
+# publish_packs.sh --member-of ASSET [--site URL] [--token-file FILE] [--dry-run] [--resume] id... : stage each map (tools/stage_packs.sh) and
 # publish it as the pack gamemann/<id>, a member of the collection page ASSET (Airdrift's is airdrift-maps), through gs-cloud's
 # shared tools/publish_pack.sh, which refuses Valve-origin files before any upload. --member-of is required: a bare publish of a map
 # pack makes a standalone Workshop page.
@@ -13,7 +13,7 @@ while [ $# -gt 0 ]; do
     case "$1" in
         --member-of) MEMBER="${2:?}"; shift 2 ;;
         --site|--token-file) PASS+=("$1" "${2:?}"); shift 2 ;;
-        --dry-run) PASS+=("$1"); shift ;;
+        --dry-run|--resume) PASS+=("$1"); shift ;;
         --*) echo "publish_packs: unknown flag $1" >&2; exit 2 ;;
         *) IDS+=("$1"); shift ;;
     esac
