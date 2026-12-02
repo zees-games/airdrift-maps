@@ -5,33 +5,26 @@
  "sha256": "30d690984cdd011aa338141804f583f979da24a042e385ebb759ddb7dd1516dc",
  "textures": {
   "looked_up": 201,
-  "drawn": 263,
+  "drawn": 244,
   "by_tier": {
    "addon": 175,
    "default": 17,
-   "fallback": 9
+   "map": 9
   },
   "free_by_tier": {
-   "addon": 233,
+   "addon": 214,
    "default": 30
   },
   "nearest_photo": [
    "bioshock/arcadia/grass",
-   "concrete/standin_block",
-   "gm_forest/3dm_rockbig_001",
-   "granitecolor_dif",
+   "de_nuke/nuke_ceiling_02",
+   "kz_communityjump/c3a2e_cfloor",
    "kz_shrubhop/shrbhp_blend_grassdirtwall001a",
    "models/bioshock/arcadia/vine5_leaves_diffuse",
    "models/bioshock/arcadia/vine_leaves_diffuse",
-   "models/bioshock/concrete_barrier_diffuse",
-   "models/bioshock/granitecolor_dif",
-   "models/bioshock/marblefloor001b",
-   "models/bioshock/stonewall050a",
-   "models/bioshock/stonewall050e",
    "models/bioshock/wall_props/hanginglamp_dif",
-   "models/props_wasteland/rockcliff_standin",
    "perftest/blendrockdirt001a",
-   "wood/standin_piling"
+   "props/tvscreen001a"
   ]
  },
  "models": {
@@ -39,7 +32,7 @@
   "by_tier": {
    "category": 8,
    "default": 119,
-   "fallback": 9
+   "map": 9
   }
  },
  "sounds": {
@@ -82,35 +75,14 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 3,
-   "ignored": 4,
-   "implemented": 31
+   "ignored": 3,
+   "implemented": 35
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "BADGES/0",
-   "BADGES/2",
-   "BADGES/4",
-   "BADGES/5",
-   "BADGES/6",
-   "BADGES/8",
-   "BIOSHOCK/PLASMID_SIGN_NEW_DIFFUSE",
-   "CS_HAVANA/{CXIVY",
-   "SBNT/SBNT_SIGN"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "bioshock/arcadia/arcadia_glens.mdl",
-   "bioshock/hephaestus/machine_gear.mdl",
-   "bioshock/machine.mdl",
-   "bioshock/metro.mdl",
-   "fragmodels/gnubbel.mdl",
-   "fragmodels/gnubbel4.mdl",
-   "fragmodels/hills_gnubbel.mdl",
-   "fragmodels/pilzport.mdl",
-   "mapeadores/kaem/alma/alma.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
@@ -132,9 +104,9 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 9,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 9,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 2,
@@ -144,11 +116,11 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 656,
-  "fits": 491,
-  "unmeasured": 249,
-  "boxed": 24,
-  "fitted_in": 210,
+  "rescaled": 712,
+  "fits": 475,
+  "unmeasured": 248,
+  "boxed": 25,
+  "fitted_in": 224,
   "rescaled_upright": 1
  }
 }

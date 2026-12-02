@@ -1,0 +1,15 @@
+# Map tier (airdrift-maps-art-1): generic Kenney stand-ins (CC0) for map-author props with no free model; regex on the model path.
+^props/bhop_overthinker/arrow\.mdl$	signpost	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/arrow2\.mdl$	signpost	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/bhop1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/bhop2\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/collum1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/headsurf\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/ramp0\.mdl$	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/ramp2\.mdl$	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/ramp3\.mdl$	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/skythingy\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/weirdlogo\.mdl$	log	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
+^proxychains/algetic_props/algetic_big_1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^proxychains/algetic_props/algetic_big_2\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^proxychains/algetic_props/algetic_portal\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0

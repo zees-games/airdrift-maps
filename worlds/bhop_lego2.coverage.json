@@ -5,13 +5,13 @@
  "sha256": "4d71347b5e3356cf76f7b278519afae8d1e387e73582011ce3c0140e21f942ae",
  "textures": {
   "looked_up": 73,
-  "drawn": 137,
+  "drawn": 133,
   "by_tier": {
    "addon": 54,
-   "fallback": 19
+   "map": 19
   },
   "free_by_tier": {
-   "addon": 117,
+   "addon": 114,
    "default": 19
   },
   "nearest_photo": [
@@ -22,14 +22,14 @@
   "looked_up": 3,
   "by_tier": {
    "default": 2,
-   "fallback": 1
+   "map": 1
   }
  },
  "sounds": {
   "looked_up": 13,
   "by_tier": {
    "default": 7,
-   "fallback": 6
+   "map": 6
   }
  },
  "classes": {
@@ -58,61 +58,28 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 8,
+   "class_unsupported": 5,
    "filter_dangling": 2,
-   "input_unimplemented": 4,
    "player_input": 5,
    "target_dangling": 1
   },
   "severity": {
    "class_unsupported": "unsupported",
    "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "approximated": 8,
-   "ignored": 4,
-   "implemented": 29
+   "approximated": 3,
+   "ignored": 3,
+   "implemented": 35
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "LEGO2/240",
-   "LEGO2/244",
-   "LEGO2/245",
-   "LEGO2/248",
-   "LEGO2/255",
-   "LEGO2/260",
-   "LEGO2/BONUS",
-   "LEGO2/BTC",
-   "LEGO2/GOAL2",
-   "LEGO2/GROUP2",
-   "LEGO2/ID",
-   "LEGO2/INFO",
-   "LEGO2/MAINMAP",
-   "LEGO2/MAPBY",
-   "LEGO2/MUSIC",
-   "LEGO2/NICE",
-   "LEGO2/RESTART",
-   "LEGO2/TONYMONTANA",
-   "LEGO2/YE"
-  ],
-  "textures_flat": [
-   "models/player/hatsunemiku/black"
-  ],
-  "models_unmapped": [
-   "hobune/horse.mdl"
-  ],
-  "sounds_unmapped": [
-   "ambient/animal/horse_1.wav",
-   "ambient/animal/horse_6.wav",
-   "ambient/levels/citadel/field_loop1.wav",
-   "bot/great.wav",
-   "bot/oh_yea2.wav",
-   "bot/very_nice.wav"
-  ],
+  "textures_unmapped": [],
+  "textures_flat": [],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
    "game_player_equip.weapon_glock",
@@ -123,26 +90,14 @@
   "links_unresolved": [
    "logic_timer.OnTimer->weapon_scout"
   ],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
-   "env_entity_maker.ForceSpawnAtEntityOrigin",
-   "game_player_equip.use",
-   "player_weaponstrip.Strip"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:game_weapon_manager (ignored)",
    "class_unsupported:info_teleport_destination (approximated)",
    "class_unsupported:path_track (ignored)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_knife (approximated)",
    "class_unsupported:weapon_usp (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
-   "input_unimplemented:env_entity_maker.ForceSpawnAtEntityOrigin",
-   "input_unimplemented:game_player_equip.use",
-   "input_unimplemented:player_weaponstrip.Strip",
    "player_input:addoutput classname x23",
    "player_input:addoutput gravity x48",
    "player_input:addoutput modelindex x13",
@@ -151,18 +106,20 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 19,
-  "textures_flat": 1,
-  "models_unmapped": 1,
-  "sounds_unmapped": 6,
+  "textures_unmapped": 0,
+  "textures_flat": 0,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 4,
   "links_unresolved": 1,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 17
+  "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 4
+  "unmeasured": 4,
+  "rescaled": 1,
+  "fitted_in": 1
  }
 }

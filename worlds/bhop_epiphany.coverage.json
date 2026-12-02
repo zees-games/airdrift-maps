@@ -5,18 +5,17 @@
  "sha256": "a742331f1164bd0b96da0eb907e69f16535215313dea59599fb12f52e4ddeaa6",
  "textures": {
   "looked_up": 97,
-  "drawn": 100,
+  "drawn": 99,
   "by_tier": {
    "addon": 93,
    "default": 2,
-   "fallback": 2
+   "map": 2
   },
   "free_by_tier": {
-   "addon": 96,
+   "addon": 95,
    "default": 4
   },
   "nearest_photo": [
-   "models/props_wasteland/rockcliff_standin",
    "nature/blenddirtdirt001a",
    "nature/blendmilrock001_ground002",
    "nature/blendrockdirt006a",
@@ -28,7 +27,7 @@
   "by_tier": {
    "category": 11,
    "default": 80,
-   "fallback": 1,
+   "map": 1,
    "parts": 1
   }
  },
@@ -36,7 +35,7 @@
   "looked_up": 6,
   "by_tier": {
    "default": 5,
-   "fallback": 1
+   "map": 1
   }
  },
  "classes": {
@@ -56,37 +55,27 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
    "filter_dangling": 2,
    "player_input": 3,
    "target_dangling": 6,
    "teleport_dangling": 2
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "filter_dangling": "source",
    "player_input": "unsupported",
    "target_dangling": "source",
    "teleport_dangling": "source"
   },
   "classes": {
-   "approximated": 2,
-   "ignored": 2,
-   "implemented": 26
+   "ignored": 1,
+   "implemented": 29
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "FIBBS/VOL_LIGHT",
-   "FIBBS/VOL_LIGHT2"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/cs_assault/stoplight.mdl"
-  ],
-  "sounds_unmapped": [
-   "ambient/guit1.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [
@@ -95,30 +84,29 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "player_input:addoutput classname x88",
    "player_input:addoutput gravity x94",
    "player_input:setdamagefilter x1"
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
-  "sounds_unmapped": 1,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
-  "rescaled": 580,
+  "rescaled": 604,
   "rescaled_upright": 14,
-  "fits": 592,
-  "unmeasured": 245,
+  "fits": 615,
+  "unmeasured": 250,
   "boxed": 36,
-  "fitted_in": 32
+  "fitted_in": 33
  }
 }

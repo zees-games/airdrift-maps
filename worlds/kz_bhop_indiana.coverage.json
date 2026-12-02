@@ -5,18 +5,20 @@
  "sha256": "b0a8b55e0e3a86e2cfa97152b27a70e5f4461000c8b7367c420f443c7f5f65eb",
  "textures": {
   "looked_up": 99,
-  "drawn": 107,
+  "drawn": 102,
   "by_tier": {
    "addon": 66,
    "default": 13,
-   "fallback": 20
+   "map": 20
   },
   "free_by_tier": {
-   "addon": 74,
+   "addon": 69,
    "default": 33
   },
   "nearest_photo": [
-   "models/props_wasteland/rockcliff_standin",
+   "cs_havana/carving01",
+   "de_aztec/trim128b",
+   "de_aztec/trim64b",
    "nature/blendcliffgrass001a",
    "nature/blendgrassgrass001a",
    "nature/blendgrassgrass001a_wvt_patch",
@@ -30,14 +32,14 @@
   "by_tier": {
    "category": 2,
    "default": 26,
-   "fallback": 1
+   "map": 1
   }
  },
  "sounds": {
   "looked_up": 8,
   "by_tier": {
    "default": 4,
-   "fallback": 4
+   "map": 4
   }
  },
  "classes": {
@@ -63,9 +65,9 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
+   "class_unsupported": 2,
    "filter_dangling": 1,
-   "input_unimplemented": 5,
+   "input_unimplemented": 1,
    "player_input": 2,
    "target_dangling": 2,
    "volume_parented": 1
@@ -79,44 +81,16 @@
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 7,
-   "ignored": 4,
-   "implemented": 44
+   "approximated": 4,
+   "ignored": 3,
+   "implemented": 48
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "BHOP_INDIANA/BONUS",
-   "BHOP_INDIANA/INDYNUMBER0",
-   "BHOP_INDIANA/INDYNUMBER1",
-   "BHOP_INDIANA/INDYNUMBER2",
-   "BHOP_INDIANA/INDYNUMBER3",
-   "BHOP_INDIANA/INDYNUMBER4",
-   "BHOP_INDIANA/INDYNUMBER5",
-   "BHOP_INDIANA/INDYNUMBER6",
-   "BHOP_INDIANA/INDYNUMBER7",
-   "BHOP_INDIANA/INDYNUMBER8",
-   "BHOP_INDIANA/INDYNUMBER9",
-   "BHOP_INDIANA/JUMPS",
-   "BHOP_INDIANA/OFF",
-   "BHOP_INDIANA/ON",
-   "BHOP_INDIANA/RS",
-   "BHOP_INDIANA/SCORE",
-   "CS_ITALY/IVY03",
-   "CS_ITALY/IVY05",
-   "CS_ITALY/IVY05A",
-   "CS_ITALY/IVY06"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "pigeon.mdl"
-  ],
-  "sounds_unmapped": [
-   "ambient/animal/bird_flapping_2.wav",
-   "ambient/animal/frog_1.wav",
-   "ambient/animal/frog_2.wav",
-   "physics/plastic/plastic_barrel_roll_loop1.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
    "game_player_equip.ammo_acp45",
@@ -127,45 +101,35 @@
    "trigger_multiple.OnTrigger->ri_snd"
   ],
   "inputs_unimplemented": [
-   "env_hudhint.HideHudHint",
-   "env_hudhint.ShowHudHint",
-   "env_splash.Splash",
-   "player_weaponstrip.Strip",
-   "point_servercommand.Command"
+   "env_splash.Splash"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_smokegrenade (approximated)",
-   "input_unimplemented:env_hudhint.HideHudHint",
-   "input_unimplemented:env_hudhint.ShowHudHint",
    "input_unimplemented:env_splash.Splash",
-   "input_unimplemented:player_weaponstrip.Strip",
-   "input_unimplemented:point_servercommand.Command",
    "player_input:addoutput targetname x457",
    "player_input:setdamagefilter x2",
    "volume_parented:trigger_teleport#268 -> phys_ball"
   ]
  },
  "counts": {
-  "textures_unmapped": 20,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
-  "sounds_unmapped": 4,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 3,
   "links_unresolved": 1,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 12
+  "gameplay_lost": 6
  },
  "prop_fit": {
-  "rescaled": 178,
+  "unmeasured": 28,
+  "rescaled": 182,
   "rescaled_upright": 2,
   "boxed": 4,
-  "unmeasured": 29,
   "fits": 60,
   "fitted_in": 10
  }

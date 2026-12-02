@@ -1,0 +1,3 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^badges/checkpointon\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^items/gift_drop\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0

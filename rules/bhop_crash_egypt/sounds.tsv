@@ -1,0 +1,13 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^crash_bandicoot_original/crates/checkpoint_open\.wav$	door_open	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^crash_bandicoot_original/crates/crystal\.wav$	energy	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^crash_bandicoot_original/crates/uka_uka\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^crash_bandicoot_original/crates/wumpa_collect\.wav$	energy	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^crash_bandicoot_original/egypt/bug_loop\.wav$	machine_low	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^crash_bandicoot_original/egypt/mummy_case\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^effects/crate/crate_break\.wav$	explosion	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^effects/crate/crate_jump\.wav$	door_open	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^effects/crate/crate_trigger\.wav$	door_open	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^effects/crate/nitro_idle1\.wav$	explosion	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^effects/crate/nitro_idle2\.wav$	explosion	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^effects/crate/tnt_timer\.wav$	explosion	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0

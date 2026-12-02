@@ -38,7 +38,7 @@
  "models": {
   "looked_up": 7,
   "by_tier": {
-   "fallback": 7
+   "map": 7
   }
  },
  "sounds": {
@@ -76,15 +76,7 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "bhop_sqee/echelle.mdl",
-   "bhop_sqee/fin.mdl",
-   "bhop_sqee/lvl1.mdl",
-   "bhop_sqee/lvl10.mdl",
-   "bhop_sqee/lvl2.mdl",
-   "bhop_sqee/lvl4_cercle.mdl",
-   "bhop_sqee/lvl8.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -99,7 +91,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 7,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -108,5 +100,8 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "prop_fit": {}
+ "prop_fit": {
+  "rescaled": 63,
+  "fitted_in": 63
+ }
 }

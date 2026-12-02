@@ -1,0 +1,7 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^ambient/levels/citadel/field_loop1\.wav$	energy	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^hide/hideitem_skill_hp\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^hide/hideitem_skill_trap01\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^hide/hideitem_skill_trap02\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^hide/hideitem_skill_trap03\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^ui/randombox_in\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0

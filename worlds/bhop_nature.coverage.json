@@ -5,32 +5,28 @@
  "sha256": "72f734de16ad7b34bbba65e56cb8460e440ab6a798410fa82825646eb7164c46",
  "textures": {
   "looked_up": 106,
-  "drawn": 164,
+  "drawn": 149,
   "by_tier": {
    "addon": 91,
    "default": 10,
-   "fallback": 5
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 148,
+   "addon": 133,
    "default": 16
   },
   "nearest_photo": [
-   "concrete/standin_block",
-   "decals/ivy03",
    "models/msc/e_leaves",
    "models/props_foliage/mall_trees_branches01",
    "models/props_foliage/mall_trees_branches02",
    "models/props_foliage/mall_trees_branches03",
    "models/props_foliage/ped_tree01_leaves_autumn02",
-   "models/z-o-m-b-i-e/metro_2033/metal/metal_d5",
-   "models/z-o-m-b-i-e/metro_2033/metal/metal_rod",
-   "models/z-o-m-b-i-e/metro_2033/metal/metal_truba3",
-   "models/z-o-m-b-i-e/metro_2033/metal/metal_truba8",
-   "models/z-o-m-b-i-e/metro_2033/metal/metal_truba_sneg",
-   "models/z-o-m-b-i-e/stalker/grnd/grnd_rocks_06",
    "models/z-o-m-b-i-e/stalker/mtl/mtl_ventil_pod_01",
-   "nature/blendsandweed005a"
+   "nature/blendsandweed005a",
+   "z-o-m-b-i-e/metro_2033/concrete/concrete_razlom_library_l",
+   "z-o-m-b-i-e/stalker/ston/ston_beton_ch_09_d",
+   "z-o-m-b-i-e/stalker/ston/ston_walls2",
+   "z-o-m-b-i-e/stalker/ston/ston_walls2_1"
   ]
  },
  "models": {
@@ -38,14 +34,14 @@
   "by_tier": {
    "category": 4,
    "default": 43,
-   "fallback": 6
+   "map": 6
   }
  },
  "sounds": {
   "looked_up": 22,
   "by_tier": {
    "default": 10,
-   "fallback": 12
+   "map": 12
   }
  },
  "classes": {
@@ -65,66 +61,33 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
    "filter_dangling": 1,
-   "input_unimplemented": 2,
+   "input_unimplemented": 1,
    "player_input": 3
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "filter_dangling": "source",
    "input_unimplemented": "unsupported",
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 5,
-   "ignored": 3,
-   "implemented": 24
+   "ignored": 2,
+   "implemented": 30
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CS_ITALY/IVY06",
-   "FIBBS/VOL_LIGHT",
-   "Z-O-M-B-I-E/METRO_2033/WM/WM_POTEK_05",
-   "Z-O-M-B-I-E/STALKER/VINE/VINE_DRIED_UP",
-   "Z-O-M-B-I-E/STALKER/VINE/VINE_RICH"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "loopix/tropical/flax1r.mdl",
-   "loopix/tropical/tropw7.mdl",
-   "stromy/plum_1.mdl",
-   "z-o-m-b-i-e/st/big_object/st_katushka_03.mdl",
-   "z-o-m-b-i-e/st/briks_block/st_poddon_01.mdl",
-   "z-o-m-b-i-e/st/cistern/st_cistern_01.mdl"
-  ],
-  "sounds_unmapped": [
-   "ambient/animal/bird14.wav",
-   "ambient/animal/bird19.wav",
-   "ambient/animal/bird20.wav",
-   "ambient/animal/bird4.wav",
-   "ambient/animal/bird9.wav",
-   "ambient/animal/flies3.wav",
-   "ambient/animal/flies4.wav",
-   "ambient/animal/flies5.wav",
-   "ambient/animal/frog_2.wav",
-   "ambient/animal/frog_3.wav",
-   "ambient/animal/snake1.wav",
-   "ambient/animal/snake3.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawnAtEntityOrigin",
    "env_tonemap_controller.SetTonemapRate"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:env_entity_maker.ForceSpawnAtEntityOrigin",
    "input_unimplemented:env_tonemap_controller.SetTonemapRate",
    "player_input:addoutput gravity x8",
    "player_input:addoutput targetname x268",
@@ -132,22 +95,22 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
-  "sounds_unmapped": 12,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 7
+  "gameplay_lost": 4
  },
  "prop_fit": {
-  "fits": 117,
-  "rescaled": 45,
+  "fits": 89,
+  "rescaled": 89,
   "fitted_in": 11,
   "unmeasured": 29,
-  "boxed": 1
+  "boxed": 13
  }
 }

@@ -5,14 +5,14 @@
  "sha256": "3d7ed172c4b989e564fe2ad7bb64837a8c4c3a2ba0468a28c45462a2ef422580",
  "textures": {
   "looked_up": 156,
-  "drawn": 190,
+  "drawn": 182,
   "by_tier": {
    "addon": 122,
    "default": 29,
-   "fallback": 5
+   "map": 5
   },
   "free_by_tier": {
-   "addon": 162,
+   "addon": 154,
    "default": 28
   },
   "nearest_photo": [
@@ -24,14 +24,14 @@
   "by_tier": {
    "category": 1,
    "default": 9,
-   "fallback": 44
+   "map": 44
   }
  },
  "sounds": {
   "looked_up": 4,
   "by_tier": {
    "default": 1,
-   "fallback": 3
+   "map": 3
   }
  },
  "classes": {
@@ -73,8 +73,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 9,
+   "class_unsupported": 3,
+   "input_unimplemented": 6,
    "player_input": 2,
    "target_dangling": 1,
    "volume_follows": 5,
@@ -89,71 +89,16 @@
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 11,
+   "approximated": 4,
    "ignored": 4,
-   "implemented": 36
+   "implemented": 43
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CS_ITALY/IVY06",
-   "FOX/NAME",
-   "HAMSTER/SPOTTED",
-   "STAGE_SPIDER/SPINNEROT",
-   "STAGE_SPIDER/STAGE_SPIDER1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "amstaff/schwert.mdl",
-   "animals/bear.mdl",
-   "animals/cat.mdl",
-   "animals/faintgoatkopf.mdl",
-   "animals/faintgoatkopf1.mdl",
-   "animals/hundekopf.mdl",
-   "animals/lion.mdl",
-   "animals/spinne.mdl",
-   "fish/b.mdl",
-   "fish/blue.mdl",
-   "fish/f.mdl",
-   "fish/g.mdl",
-   "fish/gp.mdl",
-   "fish/k.mdl",
-   "fish/manta1.mdl",
-   "fish/miggo13.mdl",
-   "fish/n.mdl",
-   "fish/no.mdl",
-   "fish/nose.mdl",
-   "fish/noses.mdl",
-   "fish/p.mdl",
-   "fish/ping.mdl",
-   "fish/r.mdl",
-   "fish/s.mdl",
-   "fish/sangre.mdl",
-   "fish/sv.mdl",
-   "fish/t.mdl",
-   "fish/tiger.mdl",
-   "galleons/shark.mdl",
-   "hell/big.mdl",
-   "hell/hundebein.mdl",
-   "hell/hundebeinhl.mdl",
-   "hell/hundebeinhr.mdl",
-   "hell/hundebeinv.mdl",
-   "hell/name.mdl",
-   "hell/name1.mdl",
-   "hell/nuss.mdl",
-   "hell/razer.mdl",
-   "hell/sq.mdl",
-   "hund/de.mdl",
-   "skar/frog.mdl",
-   "skar/shark.mdl",
-   "skar/zebra.mdl",
-   "spidereye/eye1.mdl"
-  ],
-  "sounds_unmapped": [
-   "admin_plugin/booom.wav",
-   "admin_plugin/funny/dude_videogamesdont.wav",
-   "ambient/animal/dog5.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
    "func_rot_button.StartDisabled",
@@ -180,11 +125,8 @@
   "inputs_unimplemented": [
    "env_bubbles.Activate",
    "env_bubbles.Deactivate",
-   "env_hudhint.ShowHudHint",
-   "game_player_equip.Use",
    "phys_thruster.Activate",
    "phys_thruster.Deactivate",
-   "point_servercommand.Command",
    "point_spotlight.LightOff",
    "point_spotlight.LightOn"
   ],
@@ -199,14 +141,10 @@
    "class_unsupported:path_track (approximated)",
    "class_unsupported:phys_keepupright (approximated)",
    "class_unsupported:phys_thruster (approximated)",
-   "class_unsupported:point_viewcontrol (approximated)",
    "input_unimplemented:env_bubbles.Activate",
    "input_unimplemented:env_bubbles.Deactivate",
-   "input_unimplemented:env_hudhint.ShowHudHint",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:phys_thruster.Activate",
    "input_unimplemented:phys_thruster.Deactivate",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn",
    "player_input:color x2",
@@ -215,22 +153,22 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 5,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 44,
-  "sounds_unmapped": 3,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 17,
   "links_unresolved": 1,
-  "inputs_unimplemented": 9,
+  "inputs_unimplemented": 6,
   "surfaces_opaque": 5,
-  "gameplay_lost": 16
+  "gameplay_lost": 12
  },
  "prop_fit": {
-  "rescaled": 53,
+  "rescaled": 180,
+  "fitted_in": 36,
+  "boxed": 31,
   "rescaled_upright": 34,
-  "boxed": 1,
-  "fits": 166,
-  "fitted_in": 3
+  "fits": 112
  }
 }

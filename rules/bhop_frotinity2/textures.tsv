@@ -1,0 +1,5 @@
+# Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
+amptextures/texture2	pbr_kenney_prototype_light_02	
+amptextures/texture3	pbr_kenney_prototype_light_02	
+materials/tools/toolsnodraw	pbr_kenney_prototype_light_02	
+shiroko/ot_tropicfall	pbr_kenney_prototype_light_02	

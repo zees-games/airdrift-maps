@@ -9,13 +9,15 @@
   "by_tier": {
    "addon": 22,
    "default": 2,
-   "fallback": 15
+   "map": 15
   },
   "free_by_tier": {
    "addon": 22,
    "default": 17
   },
-  "nearest_photo": []
+  "nearest_photo": [
+   "xc/lj"
+  ]
  },
  "models": {
   "looked_up": 0,
@@ -25,7 +27,7 @@
   "looked_up": 5,
   "by_tier": {
    "default": 3,
-   "fallback": 2
+   "map": 2
   }
  },
  "classes": {
@@ -45,47 +47,25 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
    "filter_dangling": 3,
    "player_input": 2,
    "target_dangling": 2
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "filter_dangling": "source",
    "player_input": "unsupported",
    "target_dangling": "source"
   },
   "classes": {
-   "approximated": 1,
-   "ignored": 3,
-   "implemented": 23
+   "ignored": 2,
+   "implemented": 25
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "EXPLORER2/GRUENHELL75",
-   "EXPLORER2/PFEIL",
-   "FURY2/MUSIC_RANDOM",
-   "FURY2/RESTART_MAP",
-   "FURY2/SKIP_LEVEL",
-   "LJ/240",
-   "LJ/245",
-   "LJ/250",
-   "LJ/255",
-   "LJ/260",
-   "LJ/265",
-   "LJ/270",
-   "LJ/NOTELE",
-   "LJ/PFEIL",
-   "RIVER/RIVER_FLAT_01"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
-  "sounds_unmapped": [
-   "bot/good_one_sir.wav",
-   "d3_breen.core_breen_elev_beam"
-  ],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [
@@ -100,22 +80,21 @@
    "xc/lj"
   ],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "player_input:addoutput targetname x688",
    "player_input:setdamagefilter x1"
   ]
  },
  "counts": {
-  "textures_unmapped": 15,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
-  "sounds_unmapped": 2,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 2,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 4,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
  "prop_fit": {}
 }

@@ -1,0 +1,7 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^ambient/animal/bird11\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0
+^ambient/animal/bird15\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0
+^ambient/animal/bird2\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0
+^ambient/animal/bird20\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0
+^ambient/animal/bird5\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0
+^ambient/misc/flour_light_loud\.wav$	machine_low	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0

@@ -5,30 +5,22 @@
  "sha256": "5b6447667b050c8b8780bc667cb8a4c65f73f43d6d9aa3d7105eb755f805a30e",
  "textures": {
   "looked_up": 32,
-  "drawn": 38,
+  "drawn": 31,
   "by_tier": {
    "addon": 31,
    "default": 1
   },
   "free_by_tier": {
-   "addon": 38
+   "addon": 31
   },
-  "nearest_photo": [
-   "decals/arrow",
-   "models/props/generated_prop/oldstone10",
-   "models/props/generated_prop/oldstone1_fullbright",
-   "models/props/generated_prop/oldstone2_2",
-   "models/props/generated_prop/oldstone4",
-   "models/props/generated_prop/oldstone5",
-   "models/props/generated_prop/oldstone8_fullbright"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 10,
   "by_tier": {
    "category": 2,
    "default": 7,
-   "fallback": 1
+   "map": 1
   }
  },
  "sounds": {
@@ -62,16 +54,13 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 1,
-   "implemented": 12
+   "implemented": 13
   }
  },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/generated_pit_brokenramp.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -89,7 +78,7 @@
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 1,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -99,6 +88,6 @@
   "gameplay_lost": 3
  },
  "prop_fit": {
-  "fits": 285
+  "fits": 286
  }
 }

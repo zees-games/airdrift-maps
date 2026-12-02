@@ -5,28 +5,22 @@
  "sha256": "bf92dfb9e8bf3534c1ba3479c5652d64dcd4b1e21502d5855819d6b206c65855",
  "textures": {
   "looked_up": 93,
-  "drawn": 207,
+  "drawn": 182,
   "by_tier": {
    "addon": 84,
    "default": 6,
-   "fallback": 3
+   "map": 3
   },
   "free_by_tier": {
-   "addon": 198,
+   "addon": 173,
    "default": 9
   },
   "nearest_photo": [
    "foliage/statue",
-   "models/cofprops/rusty_bike/rustybike",
-   "models/cofprops/sand_heap/sandheap",
-   "models/cofprops/sandlada/sand1",
-   "models/cofprops/sandlada/sand2",
-   "models/cofprops/wood_stack/woodstack",
    "models/props/cs_assault/streetlight",
    "models/props/cs_assault/streetlight_on",
    "models/props/cs_militia/crate_extralargemill",
    "models/props/cs_militia/crate_extrasmallmil",
-   "models/props/cs_office/crate_office_indoor_64",
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_banyan_leaves_01_static",
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_banyan_trunk_01_color",
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_fern_01",
@@ -37,25 +31,22 @@
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_tropical_foliage_02_color",
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_tropical_foliage_03_color",
    "models/props/de_aztec/hr_aztec/aztec_foliage/hr_aztec_yucca_01_color",
-   "models/props/de_aztec/hr_aztec/aztec_wood_formwork/aztec_wood_formwork_01_color",
-   "models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_01_wood_color",
-   "models/props/de_dust/hr_dust/dust_crates/dust_shipping_crate_02_wood_color",
    "models/props/de_dust/hr_dust/dust_crates/plastic_crate_01_color",
-   "models/props/de_dust/hr_dust/dust_kasbah/dust_kasbah_wood_planks",
-   "models/props/de_dust/hr_dust/dust_metal_panels/dust_metal_panels_rusty_alpha_01",
    "models/props/de_inferno/flower_barrel",
-   "models/props/de_nuke/hr_nuke/metal_ladder_001/metal_ladder_001",
-   "models/props/de_prodigy/wood_pallet_01",
    "models/props/de_vertigo/barrelwarning_clean",
    "models/props_downtown/street_signs",
    "models/props_foliage/mall_large_pots01",
    "models/props_foliage/mall_trees_barks01",
    "models/props_foliage/mall_trees_branches01",
-   "models/props_highway/metal_corrugated03a",
    "models/props_mill/pipeset32d",
-   "models/props_pipes/pipeset_metal02",
-   "models/props_unique/wooden_barricade",
-   "realworldtextures/grass/grassblend"
+   "realworldtextures/grass/grassblend",
+   "realworldtextures/walls/deepcharcoal",
+   "realworldtextures/walls/mink",
+   "realworldtextures/walls/montereygray",
+   "realworldtextures/walls/mysticblack",
+   "realworldtextures/walls/winningred",
+   "worldspawn/forwardviewexanimo",
+   "worldspawn/sideviewexanimo"
   ]
  },
  "models": {
@@ -63,14 +54,14 @@
   "by_tier": {
    "category": 11,
    "default": 83,
-   "fallback": 15
+   "map": 15
   }
  },
  "sounds": {
   "looked_up": 15,
   "by_tier": {
    "default": 9,
-   "fallback": 6
+   "map": 6
   }
  },
  "classes": {
@@ -98,43 +89,15 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 1,
    "ignored": 3,
-   "implemented": 20
+   "implemented": 21
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "GIZA/TEMPLEWALL-1",
-   "WORLDSPAWN/ARROW",
-   "WORLDSPAWN/STRELOCZKANAZAD"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "antosha/bhop/furret.mdl",
-   "cofprops/bag1.mdl",
-   "cofprops/dead_cat.mdl",
-   "cofprops/deadvictim.mdl",
-   "cofprops/parktrad.mdl",
-   "cofprops/parktrad2.mdl",
-   "cofprops/sand_heap.mdl",
-   "cofprops/sandlada.mdl",
-   "cofprops/stadsbank.mdl",
-   "cofprops/wood_stack.mdl",
-   "props/cs_italy/trellis01.mdl",
-   "props/de_aztec/hr_aztec/aztec_wood_formwork/aztec_wood_formwork_culvert_barrier_01.mdl",
-   "props/de_mill/front_loader01_front_down.mdl",
-   "props/de_mill/front_loader01_rear.mdl",
-   "props_fortifications/traffic_barrier001.mdl"
-  ],
-  "sounds_unmapped": [
-   "ambient/animal/bird11.wav",
-   "ambient/animal/bird15.wav",
-   "ambient/animal/bird2.wav",
-   "ambient/animal/bird20.wav",
-   "ambient/animal/bird5.wav",
-   "ambient/misc/flour_light_loud.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
@@ -148,10 +111,10 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 3,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 15,
-  "sounds_unmapped": 6,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
@@ -160,10 +123,10 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 252,
-  "fits": 379,
-  "fitted_in": 54,
+  "rescaled": 287,
+  "fits": 373,
+  "fitted_in": 70,
   "unmeasured": 89,
-  "boxed": 40
+  "boxed": 42
  }
 }

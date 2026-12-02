@@ -1,0 +1,14 @@
+# Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
+/FISHINGNET	pbr_kenney_prototype_light_02	
+/GRAYTHING	pbr_kenney_prototype_dark_01	
+/OCEANSURFACE_BENEATH	pbr_kenney_prototype_light_02	
+/OCEANSURFACE_BENEATH_REGULAR	pbr_kenney_prototype_light_02	
+/OCEANWALL	pbr_kenney_prototype_light_02	
+/OCEANWALL_FADE	pbr_kenney_prototype_dark_01	
+/OCEANWALL_LIGHT	pbr_kenney_prototype_light_02	
+/OCEANWALL_PORTAL	pbr_kenney_prototype_light_02	
+/PORTALCARD	pbr_kenney_prototype_light_02	
+/U_BUBBLES	pbr_kenney_prototype_light_02	
+/U_GLOW	pbr_kenney_prototype_light_02	
+/U_GLOW_VOLUMETRIC	pbr_kenney_prototype_light_02	
+/U_TURN	pbr_kenney_prototype_light_02	

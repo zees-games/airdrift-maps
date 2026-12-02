@@ -1,0 +1,13 @@
+# Map tier (airdrift-maps-art-1): generic Kenney stand-ins (CC0) for map-author props with no free model; regex on the model path.
+^antosha/flow/name\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^antosha/pivo\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^antosha/pivo2\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^fragmodels/gnubbel\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^fragmodels/gnubbel4\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^fragmodels/gnubbel4x3\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/antenaprop\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/serzsurf\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props_xen/c4a1b/b_lowerswamp092\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props_xen/crystals/watercrystal01\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props_xen/hub/rootcage03\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^z\-o\-m\-b\-i\-e/st/fishers/st_mostik_03\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0

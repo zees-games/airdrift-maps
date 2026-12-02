@@ -1,0 +1,7 @@
+# Map tier (airdrift-maps-art-1): generic Kenney stand-ins (CC0) for map-author props with no free model; regex on the model path.
+^loopix/tropical/flax1r\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^loopix/tropical/tropw7\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^stromy/plum_1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^z\-o\-m\-b\-i\-e/st/big_object/st_katushka_03\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^z\-o\-m\-b\-i\-e/st/briks_block/st_poddon_01\.mdl$	cardboard_box	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
+^z\-o\-m\-b\-i\-e/st/cistern/st_cistern_01\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0

@@ -1,0 +1,21 @@
+# Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
+/EASTEREGG	pbr_kenney_prototype_light_02	
+/ENDTHING_DISK_TEXTUREFROMTHERE	pbr_kenney_prototype_light_02	
+/EXPLANATION_FOR_THE_STRANGE_BLACK_BOXES	pbr_kenney_prototype_dark_01	
+/FAKESKYBOX	pbr_kenney_prototype_dark_01	
+/FAKESKYBOX_FADE_FAR	pbr_kenney_prototype_dark_01	
+/FAKESKYBOX_NIGHT	pbr_kenney_prototype_dark_01	
+/LOGO	pbr_kenney_prototype_light_02	
+/PORTAL_LIGHTMAPPED_INWALL	pbr_kenney_prototype_light_02	
+/SCROLLING_SCREEN	pbr_kenney_prototype_light_02	
+/SURFACE	pbr_kenney_prototype_light_02	
+/SURFACE_DETAIL01	pbr_kenney_prototype_light_02	
+/SURFACE_DETAIL02	pbr_kenney_prototype_light_02	
+/SURFACE_MIP_CLOSE	pbr_kenney_prototype_light_02	
+/SURFACE_MIP_FAR	pbr_kenney_prototype_light_02	
+/SURFACE_STAIR	pbr_kenney_prototype_light_02	
+/SURFACE_TRIM01	pbr_kenney_prototype_light_02	
+/TOTALLY_NOT_ENCODED_MAP_MAKER_INFO	pbr_kenney_prototype_light_02	
+/TRIM_GLOW	pbr_kenney_prototype_light_02	
+/TRIM_GLOW_SMOOTH	pbr_kenney_prototype_light_02	
+/VOLUMETRIC_LIGHT	pbr_kenney_prototype_light_02	

@@ -5,18 +5,16 @@
  "sha256": "51d0b0d8c5a858e6ed3eddbb6c5a0bda499337e19256d1a1430f1591364ebe4e",
  "textures": {
   "looked_up": 25,
-  "drawn": 25,
+  "drawn": 24,
   "by_tier": {
    "addon": 23,
    "default": 2
   },
   "free_by_tier": {
-   "addon": 24,
+   "addon": 23,
    "default": 1
   },
-  "nearest_photo": [
-   "nature/water_coast01_beneath"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 0,
@@ -25,7 +23,7 @@
  "sounds": {
   "looked_up": 6,
   "by_tier": {
-   "fallback": 6
+   "map": 6
   }
  },
  "classes": {
@@ -53,22 +51,14 @@
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 1,
-   "implemented": 15
+   "implemented": 16
   }
  },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
-  "sounds_unmapped": [
-   "ambient/levels/canals/swamp_frogs_loop2.wav",
-   "skarsounds/duck/canadian long reed ac.wav",
-   "skarsounds/duck/duck-quacking animals038.wav",
-   "skarsounds/duck/honker acrylic cylinder.wav",
-   "skarsounds/duck/long reed goose call.wav",
-   "skarsounds/duck/timber sr arkansas style duck.wav"
-  ],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
@@ -82,7 +72,7 @@
   "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
-  "sounds_unmapped": 6,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,

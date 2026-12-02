@@ -5,18 +5,19 @@
  "sha256": "afc46862eec992eb43d1ca10a1413260f756c95d3866817b146469e35c3dcdfa",
  "textures": {
   "looked_up": 86,
-  "drawn": 87,
+  "drawn": 86,
   "by_tier": {
    "addon": 75,
    "default": 10,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 76,
+   "addon": 75,
    "default": 11
   },
   "nearest_photo": [
-   "de_nuke/nukblenddirtgrass"
+   "de_nuke/nukblenddirtgrass",
+   "de_tides/tides_ceiling_a"
   ]
  },
  "models": {
@@ -61,8 +62,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 4,
+   "class_unsupported": 2,
+   "input_unimplemented": 1,
    "player_input": 2
   },
   "severity": {
@@ -71,15 +72,13 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 5,
+   "approximated": 1,
    "ignored": 1,
-   "implemented": 30
+   "implemented": 34
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CUSTOM/FRUIT JELLY"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -94,10 +93,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_hudhint.ShowHudHint",
-   "game_player_equip.Use",
-   "point_hurt.Hurt",
-   "point_servercommand.Command"
+   "point_hurt.Hurt"
   ],
   "surfaces_opaque": [
    "de_train/train_bombsite_arrow_01",
@@ -108,26 +104,22 @@
   "gameplay_lost": [
    "class_unsupported:path_track (ignored)",
    "class_unsupported:point_hurt (approximated)",
-   "class_unsupported:point_tesla (approximated)",
-   "input_unimplemented:env_hudhint.ShowHudHint",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:point_hurt.Hurt",
-   "input_unimplemented:point_servercommand.Command",
    "player_input:addoutput targetname x2",
    "player_input:setdamagefilter x5"
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 6,
   "links_unresolved": 0,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 4,
-  "gameplay_lost": 9
+  "gameplay_lost": 5
  },
  "prop_fit": {
   "rescaled": 55,

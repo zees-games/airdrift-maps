@@ -5,14 +5,14 @@
  "sha256": "caebb705cf814cabf202473c525b2a12d2726748dc5bad36a69748cec664c402",
  "textures": {
   "looked_up": 94,
-  "drawn": 144,
+  "drawn": 120,
   "by_tier": {
    "addon": 74,
    "default": 19,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 132,
+   "addon": 108,
    "default": 12
   },
   "nearest_photo": [
@@ -22,17 +22,10 @@
    "models/pi_shrub/pi_bush",
    "models/props/cs_militia/crate_extralargemill",
    "models/props/cs_militia/crate_extrasmallmil",
-   "models/props/cs_office/crates_indoor",
-   "models/props/cs_office/crates_outdoor",
-   "models/props/de_inferno/bushgreen",
    "models/props/de_tides/tides_light_streetlight",
-   "models/props_foliage/oak_tree01",
    "models/props_foliage/tree_deciduous_01a_branches",
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_foliage/tree_deciduous_cards_01",
-   "models/props_pipes/pipemetal001a",
-   "models/props_pipes/pipeset_metal",
-   "models/props_pipes/pipeset_metal02",
    "nature/blendmilground008_2_plants",
    "nature/blendrockgrass"
   ]
@@ -107,9 +100,9 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 4,
+   "class_unsupported": 3,
    "filter_dangling": 1,
-   "input_unimplemented": 5,
+   "input_unimplemented": 3,
    "player_input": 4,
    "volume_parented": 8
   },
@@ -121,15 +114,13 @@
    "volume_parented": "unsupported"
   },
   "classes": {
-   "approximated": 7,
-   "ignored": 7,
-   "implemented": 48
+   "approximated": 4,
+   "ignored": 6,
+   "implemented": 52
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "NATURE/ICE"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -151,21 +142,16 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_hudhint.ShowHudHint",
    "player_speedmod.ModifySpeed",
-   "point_servercommand.Command",
    "point_spotlight.LightOff",
    "point_spotlight.LightOn"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:player_speedmod (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_elite (approximated)",
    "class_unsupported:weapon_scout (approximated)",
-   "input_unimplemented:env_hudhint.ShowHudHint",
    "input_unimplemented:player_speedmod.ModifySpeed",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:point_spotlight.LightOff",
    "input_unimplemented:point_spotlight.LightOn",
    "player_input:addoutput gravity x6",
@@ -183,21 +169,21 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 13,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 21
+  "gameplay_lost": 18
  },
  "prop_fit": {
   "rescaled": 268,
   "boxed": 12,
-  "fits": 309,
+  "fits": 324,
   "fitted_in": 11
  }
 }

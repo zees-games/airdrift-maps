@@ -5,25 +5,25 @@
  "sha256": "fa60dedee8db4018d0b5b1ee049880b34a4433b6dfceade795e44f83c2d0996c",
  "textures": {
   "looked_up": 238,
-  "drawn": 257,
+  "drawn": 246,
   "by_tier": {
    "addon": 182,
    "default": 7,
-   "fallback": 49
+   "map": 49
   },
   "free_by_tier": {
-   "addon": 200,
+   "addon": 189,
    "default": 57
   },
   "nearest_photo": [
-   "dev/dev_waterbeneath2",
+   "cncr04sp2/plaster/rfceilingtile01_s",
+   "egypt/base_plaster",
+   "egypt/wall_stone1_plain",
    "george/blend_rock",
    "models/fibbs/torch",
    "models/fibbs/torchmount",
    "models/george/tesquo/bluemet_b",
    "models/george/tesquo/bluemet_d",
-   "models/george/tesquo/cr_miscwood2b",
-   "models/george/tesquo/nukroof01",
    "models/george/tesquo/prodwndwa",
    "models/george/tesquo/yellow_neon",
    "models/trees/new_elm",
@@ -36,7 +36,7 @@
   "by_tier": {
    "category": 1,
    "default": 13,
-   "fallback": 2
+   "map": 2
   }
  },
  "sounds": {
@@ -65,78 +65,20 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 2,
    "player_input": 4
   },
   "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 2,
    "ignored": 2,
-   "implemented": 34
+   "implemented": 36
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "GEORGE/TESQUO/CREDITS",
-   "GEORGE/TESQUO/DOUBLETIME",
-   "GEORGE/TESQUO/HIDDEN",
-   "GEORGE/TESQUO/NEXTLEVELM8",
-   "GEORGE/TESQUO/OSU/GREEN/0",
-   "GEORGE/TESQUO/OSU/GREEN/0FADE",
-   "GEORGE/TESQUO/OSU/GREEN/1",
-   "GEORGE/TESQUO/OSU/GREEN/2",
-   "GEORGE/TESQUO/OSU/GREEN/3",
-   "GEORGE/TESQUO/OSU/GREEN/4",
-   "GEORGE/TESQUO/OSU/GREEN/5",
-   "GEORGE/TESQUO/OSU/GREEN/6",
-   "GEORGE/TESQUO/OSU/GREEN/7",
-   "GEORGE/TESQUO/OSU/ORANGE/0",
-   "GEORGE/TESQUO/OSU/ORANGE/1",
-   "GEORGE/TESQUO/OSU/ORANGE/2",
-   "GEORGE/TESQUO/OSU/ORANGE/3",
-   "GEORGE/TESQUO/OSU/ORANGE/4",
-   "GEORGE/TESQUO/OSU/ORANGE/5",
-   "GEORGE/TESQUO/OSU/ORANGE/5FADE",
-   "GEORGE/TESQUO/OSU/ORANGE/6",
-   "GEORGE/TESQUO/OSU/ORANGE/6FADE",
-   "GEORGE/TESQUO/OSU/ORANGE/7",
-   "GEORGE/TESQUO/OSU/ORANGE/7FADE",
-   "GEORGE/TESQUO/OSU/ORANGE/8",
-   "GEORGE/TESQUO/OSU/ORANGE/8FADE",
-   "GEORGE/TESQUO/OSU/ORANGE/9",
-   "GEORGE/TESQUO/OSU/ORANGE/9FADE",
-   "GEORGE/TESQUO/OSU/PINK/0",
-   "GEORGE/TESQUO/OSU/PINK/1",
-   "GEORGE/TESQUO/OSU/PINK/1FADE",
-   "GEORGE/TESQUO/OSU/PINK/2",
-   "GEORGE/TESQUO/OSU/PINK/2FADE",
-   "GEORGE/TESQUO/OSU/PINK/3",
-   "GEORGE/TESQUO/OSU/PINK/3FADE",
-   "GEORGE/TESQUO/OSU/PINK/4",
-   "GEORGE/TESQUO/OSU/PINK/4FADE",
-   "GEORGE/TESQUO/OSU/PINK/5",
-   "GEORGE/TESQUO/OSU/PINK/5FADE",
-   "GEORGE/TESQUO/OSU/PINK/6",
-   "GEORGE/TESQUO/OSU/PINK/6FADE",
-   "GEORGE/TESQUO/OSU/PINK/7",
-   "GEORGE/TESQUO/OSU/PINK/7FADE",
-   "GEORGE/TESQUO/OSU/PINK/8",
-   "GEORGE/TESQUO/OSU/PINK/9",
-   "GEORGE/TESQUO/OSULOGO",
-   "GEORGE/TESQUO/PRODUCTS/AIMER",
-   "GEORGE/TESQUO/PRODUCTS/FLUME",
-   "GEORGE/TESQUO/START"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "george/tesquo/house.mdl",
-   "george/tesquo/sidesew.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
@@ -144,17 +86,11 @@
    "game_player_equip.weapon_glock"
   ],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "game_player_equip.Use",
-   "player_weaponstrip.Strip"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [
    "cs_assault/assault_window_decal01"
   ],
   "gameplay_lost": [
-   "class_unsupported:player_weaponstrip (approximated)",
-   "input_unimplemented:game_player_equip.Use",
-   "input_unimplemented:player_weaponstrip.Strip",
    "player_input:addoutput classname x9",
    "player_input:addoutput gravity x43",
    "player_input:addoutput targetname x130",
@@ -162,22 +98,22 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 49,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 2,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 7
+  "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 145,
+  "rescaled": 154,
   "boxed": 6,
   "unmeasured": 52,
-  "fitted_in": 11,
+  "fitted_in": 20,
   "fits": 64
  }
 }

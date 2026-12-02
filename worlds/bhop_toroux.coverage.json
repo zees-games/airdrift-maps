@@ -5,14 +5,14 @@
  "sha256": "e86c8971e5e1191f1eaec5391064280f40a4c2f2dbcaed0b359a8c5386256872",
  "textures": {
   "looked_up": 33,
-  "drawn": 34,
+  "drawn": 33,
   "by_tier": {
    "addon": 12,
    "default": 3,
-   "fallback": 18
+   "map": 18
   },
   "free_by_tier": {
-   "addon": 13,
+   "addon": 12,
    "default": 21
   },
   "nearest_photo": [
@@ -52,32 +52,12 @@
    "filter_dangling": "source"
   },
   "classes": {
-   "approximated": 1,
    "ignored": 2,
-   "implemented": 17
+   "implemented": 18
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "MYTEXTURES/HOUSE1",
-   "MYTEXTURES/MAN WHITE",
-   "MYTEXTURES/TREE AND SUN",
-   "MYTEXTURES/TREE2",
-   "MYTEXTURES/TREE3",
-   "PAINTBALL/PB_CYAN",
-   "TOROUX/BONUSAPPLE",
-   "TOROUX/BONUSHAIKU",
-   "TOROUX/DREAM",
-   "TOROUX/GON",
-   "TOROUX/MAKMAK",
-   "TOROUX/MAPMADEBYTOROUXAPPLE",
-   "TOROUX/MAPMADEBYTOROUXHAIKU",
-   "TOROUX/RESTARTAPPLE",
-   "TOROUX/RESTARTHAIKU",
-   "TOROUX/ROGER",
-   "TOROUX/STARTCUT",
-   "TOROUX/THANKYOU"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -91,7 +71,7 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 18,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,

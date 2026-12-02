@@ -5,14 +5,14 @@
  "sha256": "dadedc3739cc822cd663ada7fd04bfb5858bc87fdcf98f5e226e53d0bc601a6f",
  "textures": {
   "looked_up": 27,
-  "drawn": 27,
+  "drawn": 25,
   "by_tier": {
    "addon": 18,
    "default": 7,
-   "fallback": 2
+   "map": 2
   },
   "free_by_tier": {
-   "addon": 18,
+   "addon": 16,
    "default": 9
   },
   "nearest_photo": []
@@ -56,8 +56,8 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 5,
-   "input_unimplemented": 5,
+   "class_unsupported": 3,
+   "input_unimplemented": 3,
    "player_input": 4,
    "volume_follows": 4
   },
@@ -68,16 +68,13 @@
    "volume_follows": "handled"
   },
   "classes": {
-   "approximated": 7,
-   "ignored": 2,
-   "implemented": 34
+   "approximated": 3,
+   "ignored": 1,
+   "implemented": 39
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CUSTOM/COPYMARK",
-   "CUSTOM/LITHIUM"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -92,8 +89,6 @@
   "links_unresolved": [],
   "inputs_unimplemented": [
    "ai_changetarget.Activate",
-   "env_hudhint.ShowHudHint",
-   "game_player_equip.Use",
    "player_speedmod.ModifySpeed",
    "point_hurt.Hurt"
   ],
@@ -102,11 +97,7 @@
    "class_unsupported:ai_changetarget (approximated)",
    "class_unsupported:player_speedmod (approximated)",
    "class_unsupported:point_hurt (approximated)",
-   "class_unsupported:point_tesla (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:ai_changetarget.Activate",
-   "input_unimplemented:env_hudhint.ShowHudHint",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:player_speedmod.ModifySpeed",
    "input_unimplemented:point_hurt.Hurt",
    "player_input:addoutput health x11",
@@ -116,16 +107,16 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 5,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 14
+  "gameplay_lost": 10
  },
  "prop_fit": {
   "unmeasured": 16

@@ -5,14 +5,14 @@
  "sha256": "3167e12be2cd3866b18765329192ab21708e189c76bdb6f8352fe00984bdd527",
  "textures": {
   "looked_up": 19,
-  "drawn": 43,
+  "drawn": 41,
   "by_tier": {
    "addon": 12,
    "default": 3,
-   "fallback": 4
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 38,
+   "addon": 36,
    "default": 5
   },
   "nearest_photo": [
@@ -35,14 +35,12 @@
    "models/props_xen/crystals/xen_teleport_crystal_medium_b",
    "models/props_xen/floatingislands/asteroids_set01",
    "models/props_xen/floatingislands/floatingisland_set01",
-   "models/props_xen/xenrock",
    "models/soniamodels/crystal_caverns_crystal_group_a_mat_a",
    "models/soniamodels/crystal_caverns_crystal_group_a_mat_b",
    "models/soniamodels/generic_plant_shelldouble_01",
    "models/soniamodels/generic_plant_shellsingle_01",
    "models/soniamodels/land_plant_middle_04",
-   "models/soniamodels/land_plant_middle_04_alpha",
-   "water/water_pur_beneath"
+   "models/soniamodels/land_plant_middle_04_alpha"
   ]
  },
  "models": {
@@ -50,7 +48,7 @@
   "by_tier": {
    "category": 3,
    "default": 4,
-   "fallback": 16,
+   "map": 16,
    "skybox": 2
   }
  },
@@ -88,31 +86,9 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "FAKESKY/SKYBLOCKBLACK",
-   "FAKESKY/SKYCUB2",
-   "NIKS/SONIA_PUR",
-   "NIKS/TESTERS_PUR"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "antosha/bihop/chel.mdl",
-   "models/soniamodels/sonia_crystal.mdl",
-   "models/soniamodels/sonia_crystal4.mdl",
-   "models/soniamodels/sonia_cvetok2.mdl",
-   "models/soniamodels/sonia_cvetok3.mdl",
-   "models/soniamodels/sonia_cvetok3_1.mdl",
-   "models/soniamodels/sonia_cvetok3_2.mdl",
-   "props/shari1.mdl",
-   "props/shari2.mdl",
-   "props/shari3.mdl",
-   "props/shari4.mdl",
-   "props/shari5.mdl",
-   "props/shari6.mdl",
-   "props/shari7.mdl",
-   "props/shari8.mdl",
-   "props/shari9.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -125,9 +101,9 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -137,7 +113,8 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "fits": 57,
-  "fitted_in": 1
+  "rescaled": 69,
+  "fitted_in": 44,
+  "fits": 57
  }
 }

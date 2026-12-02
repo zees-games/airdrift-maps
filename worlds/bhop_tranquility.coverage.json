@@ -5,28 +5,26 @@
  "sha256": "089fef229d38cd7357bc009340fe53118cfdc495cf869018af03a0e2677bfe44",
  "textures": {
   "looked_up": 324,
-  "drawn": 373,
+  "drawn": 329,
   "by_tier": {
    "addon": 300,
    "default": 23,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 357,
+   "addon": 313,
    "default": 16
   },
   "nearest_photo": [
-   "adb-foliage-pack/bushes/hedge01_tex",
-   "adb-foliage-pack/bushes/leaves02_tex",
-   "adb-foliage-pack/bushes/wildbushes/leaves09_tex",
    "adb-foliage-pack/trees/leaves04_tex",
+   "de_nuke/nuke_ceiling_01",
    "de_piranesi/pi_bigbrkb",
-   "models/props/nallieheai/windowframe_window/ceiling01",
-   "models/props/nallieheai/windowframe_windowplaster/ceiling01",
-   "models/props/nallieheai/windowframe_woodblock/ceiling01",
    "nallieheai/blend/blend_grass_dirt",
    "nallieheai/blend/blend_metalfloor_dirt",
-   "nature/blendrockdirt008d"
+   "nature/blendrockdirt008d",
+   "silkroad/china/c_jin_wall_orwall",
+   "silkroad/china/c_jin_wall_soldier",
+   "silkroad/china/china_wall_blackroof01"
   ]
  },
  "models": {
@@ -34,14 +32,14 @@
   "by_tier": {
    "category": 29,
    "default": 322,
-   "fallback": 8,
+   "map": 8,
    "parts": 1
   }
  },
  "sounds": {
   "looked_up": 2,
   "by_tier": {
-   "fallback": 2
+   "map": 2
   }
  },
  "classes": {
@@ -69,30 +67,15 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 2,
    "ignored": 2,
-   "implemented": 28
+   "implemented": 30
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CS_ITALY/IVY06"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/cs_assault/ticketmachine.mdl",
-   "props/cs_havana/wndx1.mdl",
-   "props/cs_italy/it_blc_med.mdl",
-   "props/de_tides/tides_banner_a.mdl",
-   "props/nallieheai/96x96_metal_panel.mdl",
-   "props/nallieheai/circular_fan.mdl",
-   "props/nallieheai/tunnelstructure_bhwc.mdl",
-   "props_citizen_tech/till001a_base01.mdl"
-  ],
-  "sounds_unmapped": [
-   "hl1/fvox/activated.wav",
-   "nallieheai/boing.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
@@ -104,10 +87,10 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 8,
-  "sounds_unmapped": 2,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
@@ -116,11 +99,11 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 1032,
-  "unmeasured": 826,
-  "fits": 923,
-  "boxed": 155,
-  "fitted_in": 154,
+  "rescaled": 1050,
+  "unmeasured": 846,
+  "fits": 926,
+  "boxed": 163,
+  "fitted_in": 161,
   "rescaled_upright": 4
  }
 }

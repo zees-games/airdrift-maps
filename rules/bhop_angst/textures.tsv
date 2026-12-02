@@ -1,0 +1,16 @@
+# Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
+proxychains/angst_props/chips	pbr_kenney_prototype_light_02	
+proxychains/angst_props/chips2	pbr_kenney_prototype_light_02	
+proxychains/kz_bhop_algetic/strafe_ladder	pbr_kenney_prototype_light_02	
+proxychains/proxies/player_alpha_bl3	pbr_kenney_prototype_light_02	
+proxychains/proxies/player_fade_nebula	pbr_kenney_prototype_dark_01	
+proxychains/shaders/proxy_bl3	pbr_kenney_prototype_light_02	
+proxychains/shaders/proxy_firstportal	pbr_kenney_prototype_light_02	
+proxychains/shaders/proxy_nebula	pbr_kenney_prototype_light_02	
+proxychains/shaders/proxy_nebulablur	pbr_kenney_prototype_light_02	
+proxychains/sjcontest/aftershock	pbr_kenney_prototype_light_02	
+proxychains/sjcontest/earth	pbr_kenney_prototype_light_02	
+models/proxychains/borderlands/black	pbr_kenney_prototype_dark_01	
+proxychains/angst_props/black	pbr_kenney_prototype_dark_01	
+proxychains/angst_props/blackhole_rings	pbr_kenney_prototype_dark_01	
+proxychains/angst_props/blackhole_rings2	pbr_kenney_prototype_dark_01	

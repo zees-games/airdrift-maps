@@ -5,17 +5,18 @@
  "sha256": "9e156ed8c460b3c618f5235f964b840ce1c6e9d5d53877b494c90ece3c9b7de0",
  "textures": {
   "looked_up": 37,
-  "drawn": 110,
+  "drawn": 91,
   "by_tier": {
    "addon": 23,
    "default": 7,
-   "fallback": 7
+   "map": 7
   },
   "free_by_tier": {
-   "addon": 97,
+   "addon": 78,
    "default": 13
   },
   "nearest_photo": [
+   "dev/dev_measurewall01d",
    "domitibingen/foliage/deciduous_tree/jap_angelica_01/bark_06",
    "domitibingen/foliage/deciduous_tree/jap_angelica_01/branch_02",
    "domitibingen/foliage/deciduous_tree/jap_angelica_01/japaneseangelicaflowers",
@@ -26,21 +27,7 @@
    "domitibingen/foliage/deciduous_tree/weepingwillow_01/weepingwillowleaves_2",
    "models/props/de_dust/hr_dust/foliage/palm_frond_01",
    "models/props/de_dust/hr_dust/foliage/sumac_01",
-   "models/props/de_inferno/arch_stone03_new_color",
-   "models/props/de_inferno/hr_i/rock_collection/rock_b",
-   "models/props/dust_massive/rock/cliff_rock001_color",
-   "models/props/dust_massive/rock/cliff_rock003_color",
-   "models/props/dust_massive/rock/cliff_wall001_color",
-   "models/props/dust_massive/rock/cliff_wall002_color",
-   "models/props/dust_massive/rock/cliff_wall003_color",
-   "models/props/dust_massive/rock/cliff_wall004_color",
-   "models/props/dust_massive/rock/cliff_wall005_color",
-   "models/props/dust_massive/rock/cliff_wall006_color",
-   "models/props/hr_massive/hr_foliage/hr_deadwood_floor_color",
    "models/props/hr_massive/hr_foliage/hr_fern_color",
-   "models/props/pandora3/dust_massive_rock_01",
-   "models/props/pandora4/dust_massive_rock_01",
-   "models/props/rockpan/dust_massive_rock_01",
    "models/props_foliage/cattails",
    "models/props_foliage/flower_a",
    "models/props_foliage/mall_trees_branches01",
@@ -53,7 +40,6 @@
    "models/props_xen/foliage/flamingo_leaves",
    "models/props_xen/foliage/flamingo_stem",
    "models/props_xen/foliage/int_floor_foliage/int_floor_spiral_plant",
-   "models/props_xen/rocks/xen_c1a4a_obsidian_prop_001a",
    "models/rp_anaxes/plant",
    "pandora2/grassblend2"
   ]
@@ -63,7 +49,7 @@
   "by_tier": {
    "category": 2,
    "default": 39,
-   "fallback": 16,
+   "map": 16,
    "skybox": 4
   }
  },
@@ -88,49 +74,22 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 1,
    "filter_dangling": 59,
    "player_input": 4
   },
   "severity": {
-   "class_unsupported": "unsupported",
    "filter_dangling": "source",
    "player_input": "unsupported"
   },
   "classes": {
-   "ignored": 5,
-   "implemented": 20
+   "ignored": 4,
+   "implemented": 21
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "NIKS/BACK",
-   "NIKS/BUNUS",
-   "NIKS/NIKPAN2",
-   "NIKS/NIKPAN22",
-   "NIKS/NIKPANSON",
-   "NIKS/NOOB",
-   "NIKS/RESTART"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props/hr_massive/survival_dock_rope/survival_dock_rope_01.mdl",
-   "props/hr_massive/survival_dock_rope/survival_dock_rope_02.mdl",
-   "props/pandora.mdl",
-   "props/pandora3.mdl",
-   "props/pandora4.mdl",
-   "props/pandorablocks.mdl",
-   "props/pandorablocks2.mdl",
-   "props/pandorablocks3.mdl",
-   "props/pandorablocks4.mdl",
-   "props/pandorablocks5.mdl",
-   "props/pandorablocks6.mdl",
-   "props/pandorablocks7.mdl",
-   "props/pandoramed2.mdl",
-   "props_xen/xen_charger_crystal.mdl",
-   "props_xen/xen_charger_crystal_base_2.mdl",
-   "props_xen/xen_charger_crystal_mega.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -138,7 +97,6 @@
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "player_input:addoutput basevelocity x18",
    "player_input:addoutput gravity x6",
    "player_input:addoutput targetname x32",
@@ -146,21 +104,21 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 7,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 16,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 5
+  "gameplay_lost": 4
  },
  "prop_fit": {
-  "fits": 671,
-  "fitted_in": 28,
-  "rescaled": 65,
-  "boxed": 8
+  "fits": 653,
+  "fitted_in": 40,
+  "rescaled": 166,
+  "boxed": 32
  }
 }

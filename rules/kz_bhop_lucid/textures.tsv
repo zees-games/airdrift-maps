@@ -1,0 +1,8 @@
+# Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
+fof/{ladder3b	pbr_kenney_prototype_light_02	
+lucid/kz_bhop_lucid	pbr_kenney_prototype_light_02	
+lucid/ladder_green	pbr_kenney_prototype_light_02	
+lucid/ladder_purple	pbr_kenney_prototype_light_02	
+lucid/ladder_red	pbr_kenney_prototype_orange_03	
+owntextures/fadepurple	pbr_kenney_prototype_dark_01	
+owntextures/fadered	pbr_kenney_prototype_dark_01	

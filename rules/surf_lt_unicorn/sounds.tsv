@@ -1,0 +1,4 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^surf_lt_unicorn/collectable_pickup\.wav$	energy	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^surf_lt_unicorn/collectable_twinkle\.wav$	energy	Kenney Sci-Fi Sounds	https://kenney.nl/assets/sci-fi-sounds	Kenney	CC0-1.0
+^surf_lt_unicorn/m83_mc_loop\.wav$					

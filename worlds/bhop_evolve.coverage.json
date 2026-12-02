@@ -9,13 +9,15 @@
   "by_tier": {
    "addon": 20,
    "default": 4,
-   "fallback": 21
+   "map": 21
   },
   "free_by_tier": {
-   "addon": 20,
+   "addon": 21,
    "default": 24
   },
-  "nearest_photo": []
+  "nearest_photo": [
+   "z3phyr/walltrim"
+  ]
  },
  "models": {
   "looked_up": 0,
@@ -49,32 +51,8 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "/BLACK",
-   "/MATTER",
-   "/PIGEON",
-   "ZYPER/ASKOT",
-   "ZYPER/DANIELT",
-   "ZYPER/KRIST",
-   "ZYPER/KRONOMT",
-   "ZYPER/LAURET",
-   "ZYPER/MADT",
-   "ZYPER/NEWDUNT",
-   "ZYPER/PIGEONT",
-   "ZYPER/SEYTAN",
-   "ZYPER/SNIPT",
-   "ZYPER/SPINT",
-   "ZYPER/SUPERZEROT",
-   "ZYPER/ZYPERT",
-   "ZYPER/ZYPER_BHWC20_MUKMAK",
-   "ZYPER/ZYPER_BHWC20_NALLIE",
-   "ZYPER/ZYPER_BHWC20_PCPIE",
-   "ZYPER/ZYPER_BHWC20_SNIPPSKU",
-   "ZYPER/ZYPER_BHWC20_SPINACHE"
-  ],
-  "textures_flat": [
-   "black"
-  ],
+  "textures_unmapped": [],
+  "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
@@ -85,8 +63,8 @@
   "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 21,
-  "textures_flat": 1,
+  "textures_unmapped": 0,
+  "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,

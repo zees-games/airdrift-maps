@@ -5,25 +5,32 @@
  "sha256": "7986b5d19d02435b8c001f3f0aa51a392387bee925b1968cdfdf82b81b526e43",
  "textures": {
   "looked_up": 416,
-  "drawn": 432,
+  "drawn": 404,
   "by_tier": {
    "addon": 351,
    "default": 36,
-   "fallback": 29
+   "map": 29
   },
   "free_by_tier": {
-   "addon": 384,
+   "addon": 356,
    "default": 48
   },
   "nearest_photo": [
+   "aoki/aoki_blendfloor_wall",
+   "aoki/aoki_blendnodraw_wall",
    "de_chateau/rockf_blend",
    "de_dust/rockwall_blend",
    "de_piranesi/pi_bigbrkb",
+   "de_piranesi/walltrim01",
+   "de_tides/tides_wall_01",
+   "dev/dev_measurewall01d",
    "nature/blendcliffgrass001a",
    "nature/blendgrassgravel001b",
    "nature/blendprodconcgrass",
    "nature/blendrockdirt008c",
-   "nature/blendrockgrass004a"
+   "nature/blendrockgrass004a",
+   "realworldtextures/ceiling/quattro",
+   "storefront_template/storefront_template001d"
   ]
  },
  "models": {
@@ -31,14 +38,14 @@
   "by_tier": {
    "category": 19,
    "default": 112,
-   "fallback": 6
+   "map": 6
   }
  },
  "sounds": {
   "looked_up": 6,
   "by_tier": {
    "default": 2,
-   "fallback": 4
+   "map": 4
   }
  },
  "classes": {
@@ -83,9 +90,9 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 3,
+   "class_unsupported": 1,
    "filter_dangling": 8,
-   "input_unimplemented": 9,
+   "input_unimplemented": 7,
    "player_input": 2
   },
   "severity": {
@@ -95,58 +102,16 @@
    "player_input": "unsupported"
   },
   "classes": {
-   "approximated": 13,
-   "ignored": 6,
-   "implemented": 42
+   "approximated": 4,
+   "ignored": 4,
+   "implemented": 53
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "AOKI/1/REFRACT_TRANS_TEST",
-   "AOKI/2/AOKIBARSCROLL1",
-   "AOKI/2/AOKIBARSCROLL2",
-   "AOKI/2/FUKO1",
-   "AOKI/2/INSTRUMENTALITY",
-   "AOKI/2/MAPBY",
-   "AOKI/AOKI_NYAN_ASUZA_TRANS",
-   "AOKI/AOKI_NYAN_ASUZA_TRANS_B",
-   "AOKI/AOKI_OPTICAL5SCROLLREV2",
-   "AOKI/AOKI_OPTICAL6AN_SCROLL",
-   "AOKI/AOKI_OPTICAL6AN_TRANS",
-   "AOKI/AOKI_OPTICAL8_BACK1",
-   "AOKI/AOKI_OPTICAL8_BACK2",
-   "AOKI/AOKI_OPTICAL8_SCROLLSTAR",
-   "AOKI/AOKI_OPTICAL9_SCROLL",
-   "AOKI/TOOLSAREAPORTAL",
-   "AOKI/TOOLSFOG",
-   "AOKI/TOOLSHINT",
-   "AOKI/TOOLSINVISIBLE",
-   "AOKI/TOOLSOCCLUDER",
-   "AOKI/TOOLSPLAYERCLIP",
-   "AOKI/TOOLSSKIP",
-   "AOKI/TRAIN_WIN_75",
-   "AOKI/WHITE_DEV_TRANSP_BLUE",
-   "AOKI/WHITE_DEV_TRANSP_GREEN",
-   "AOKI/WHITE_DEV_TRANSP_RED",
-   "AOKI/WHITE_DEV_TRANSP_WHITE",
-   "AOKI/WHITE_DEV_TRANSP_YELLOW",
-   "MODELS/PROPS/CS_ASSAULT/CHAIN"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "props_combine/combinethumper001a.mdl",
-   "props_combine/prison01b.mdl",
-   "props_combine/stasisshield.mdl",
-   "props_combine/stasisvortex.mdl",
-   "props_docks/prefab_piling01a.mdl",
-   "xero/azucat/azucat_prop.mdl"
-  ],
-  "sounds_unmapped": [
-   "aoki/apartmentronik.wav",
-   "aoki/myu_-_eyecatch1.wav",
-   "aoki/nyan_nyan_ni_hao_nyan.wav",
-   "aoki/time-stop5.wav"
-  ],
+  "models_unmapped": [],
+  "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
    "env_laser.current",
@@ -173,8 +138,6 @@
    "env_sprite.SetParentAttachmentMaintainOffset",
    "env_spritetrail.SetParentAttachment",
    "func_smokevolume.SetDensity",
-   "game_player_equip.Use",
-   "player_weaponstrip.Strip",
    "point_spotlight.SetParentAttachment",
    "prop_dynamic.SetPlaybackRate"
   ],
@@ -193,16 +156,12 @@
    "storefront_template/storefront_template001d"
   ],
   "gameplay_lost": [
-   "class_unsupported:player_weaponstrip (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:trigger_vphysics_motion (approximated)",
    "input_unimplemented:env_physexplosion.Explode",
    "input_unimplemented:env_sprite.SetParentAttachment",
    "input_unimplemented:env_sprite.SetParentAttachmentMaintainOffset",
    "input_unimplemented:env_spritetrail.SetParentAttachment",
    "input_unimplemented:func_smokevolume.SetDensity",
-   "input_unimplemented:game_player_equip.Use",
-   "input_unimplemented:player_weaponstrip.Strip",
    "input_unimplemented:point_spotlight.SetParentAttachment",
    "input_unimplemented:prop_dynamic.SetPlaybackRate",
    "player_input:addoutput targetname x224",
@@ -210,23 +169,23 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 29,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 6,
-  "sounds_unmapped": 4,
+  "models_unmapped": 0,
+  "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 16,
   "links_unresolved": 0,
-  "inputs_unimplemented": 9,
+  "inputs_unimplemented": 7,
   "surfaces_opaque": 12,
-  "gameplay_lost": 14
+  "gameplay_lost": 10
  },
  "prop_fit": {
-  "unmeasured": 145,
-  "rescaled": 99,
+  "unmeasured": 155,
+  "rescaled": 100,
   "fits": 82,
+  "boxed": 3,
   "fitted_in": 20,
-  "boxed": 2,
   "rescaled_upright": 6
  }
 }

@@ -5,115 +5,18 @@
  "sha256": "e79ef328db86abcfa24a16d58049d93818ad71331bcb8eef41c6fb4474e5286d",
  "textures": {
   "looked_up": 16,
-  "drawn": 116,
+  "drawn": 18,
   "by_tier": {
    "addon": 14,
    "default": 2
   },
   "free_by_tier": {
-   "addon": 114,
+   "addon": 16,
    "default": 2
   },
   "nearest_photo": [
+   "egypt/wall_stone1_plain",
    "models/player/slow/madcow_v2/mad cow",
-   "models/surf_stonework3/arch1/base_stone3",
-   "models/surf_stonework3/arch1/concretewall071b",
-   "models/surf_stonework3/arch1/stonewall032a",
-   "models/surf_stonework3/arch1/train_metalceiling_02",
-   "models/surf_stonework3/arch2/base_stone3",
-   "models/surf_stonework3/arch2/concretewall071b",
-   "models/surf_stonework3/arch2/stonewall032a",
-   "models/surf_stonework3/arch2/train_metalceiling_02",
-   "models/surf_stonework3/arch2half/base_stone3",
-   "models/surf_stonework3/arch2half/concretewall071b",
-   "models/surf_stonework3/arch2half/stonewall032a",
-   "models/surf_stonework3/arch2half/train_metalceiling_02",
-   "models/surf_stonework3/arch3/base_stone3",
-   "models/surf_stonework3/arch3/concretewall071b",
-   "models/surf_stonework3/arch3/stonewall032a",
-   "models/surf_stonework3/arch3/train_metalceiling_02",
-   "models/surf_stonework3/arch3half/base_stone3",
-   "models/surf_stonework3/arch3half/concretewall071b",
-   "models/surf_stonework3/arch3half/stonewall032a",
-   "models/surf_stonework3/arch3half/train_metalceiling_02",
-   "models/surf_stonework3/arch4/base_stone3",
-   "models/surf_stonework3/arch4/concretewall071b",
-   "models/surf_stonework3/arch4/stonewall032a",
-   "models/surf_stonework3/arch4/train_metalceiling_02",
-   "models/surf_stonework3/arch4half/base_stone3",
-   "models/surf_stonework3/arch4half/concretewall071b",
-   "models/surf_stonework3/arch4half/stonewall032a",
-   "models/surf_stonework3/arch4half/train_metalceiling_02",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(12)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(143)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(151)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(166)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(17)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(191)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(205)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(209)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(21)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(213)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(230)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(233)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(258)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(262)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(273)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(276)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(281)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(324)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(358)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(4)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(65)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(78)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(82)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(85)",
-   "models/surf_stonework3/mrcow/mr_cow_stone_texture(9)",
-   "models/surf_stonework3/pillar1/base_stone3",
-   "models/surf_stonework3/pillar1/floor_mosaictiles",
-   "models/surf_stonework3/pillar1/mr_cow_stone_texture",
-   "models/surf_stonework3/pillar1/wall_stone1_plain",
-   "models/surf_stonework3/pillar2/base_stone3",
-   "models/surf_stonework3/pillar2/floor_mosaictiles",
-   "models/surf_stonework3/pillar2/mr_cow_stone_texture",
-   "models/surf_stonework3/pillar2/wall_stone1_plain",
-   "models/surf_stonework3/pillar3/base_stone3",
-   "models/surf_stonework3/pillar3/floor_mosaictiles",
-   "models/surf_stonework3/pillar3/mr_cow_stone_texture",
-   "models/surf_stonework3/pillar3/wall_stone1_plain",
-   "models/surf_stonework3/stage3corner/base_stone3",
-   "models/surf_stonework3/stage3corner/concretewall071d",
-   "models/surf_stonework3/stage3corner/floor_mosaictiles",
-   "models/surf_stonework3/stage3corner/mr_cow_stone_texture",
-   "models/surf_stonework3/stage3pillar/base_stone3",
-   "models/surf_stonework3/stage3pillar/concretewall071d",
-   "models/surf_stonework3/stage3pillar/floor_mosaictiles",
-   "models/surf_stonework3/stage3pillar/mr_cow_stone_texture",
-   "models/surf_stonework3/stage3pillar/wall_stone1_plain",
-   "models/surf_stonework3/stage4pillar/base_stone3",
-   "models/surf_stonework3/stage4pillar/concretewall041f",
-   "models/surf_stonework3/stage4pillar/concretewall041g",
-   "models/surf_stonework3/stage4pillar/concretewall071b",
-   "models/surf_stonework3/stage4pillar/floor_mosaictiles",
-   "models/surf_stonework3/stage4pillar/mr_cow_stone_texture",
-   "models/surf_stonework3/stage4pillar/stonewall032a",
-   "models/surf_stonework3/stage4spawnpillar/base_stone3",
-   "models/surf_stonework3/stage4spawnpillar/floor_mosaictiles",
-   "models/surf_stonework3/stage4spawnpillar/mr_cow_stone_texture",
-   "models/surf_stonework3/stage4spawnpillar/stonewall032a",
-   "models/surf_stonework3/stage6corner/base_stone3",
-   "models/surf_stonework3/stage6corner/concretewall041g",
-   "models/surf_stonework3/stage6corner/floor_mosaictiles",
-   "models/surf_stonework3/stage6corner/mr_cow_stone_texture",
-   "models/surf_stonework3/stage7weave/base_stone3",
-   "models/surf_stonework3/stage7weave/floor_mosaictiles",
-   "models/surf_stonework3/stage7weave/mr_cow_stone_texture",
-   "models/surf_stonework3/stage7weave/stonewall032a",
-   "models/surf_stonework3/stage7weave/wall_stone1_plain",
-   "models/surf_stonework3/stonework3model/mr_cow_stone_texture",
-   "models/surf_stonework3/torch/metalhull013a",
-   "models/surf_stonework3/torch/mr_cow_stone_texture",
    "models/thespectator/cow/cow_uv"
   ]
  },
@@ -122,7 +25,7 @@
   "by_tier": {
    "category": 14,
    "default": 1,
-   "fallback": 5
+   "map": 5
   }
  },
  "sounds": {
@@ -148,11 +51,9 @@
  },
  "gameplay": {
   "findings": {
-   "input_unimplemented": 1,
    "player_input": 1
   },
   "severity": {
-   "input_unimplemented": "unsupported",
    "player_input": "unsupported"
   },
   "classes": {
@@ -162,40 +63,31 @@
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "mrcow.mdl",
-   "stage3corner.mdl",
-   "stage6corner.mdl",
-   "stage7weave.mdl",
-   "thespectator/cow.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "point_servercommand.Command"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "input_unimplemented:point_servercommand.Command",
    "player_input:setdamagefilter x2"
   ]
  },
  "counts": {
   "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 5,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
  "prop_fit": {
-  "rescaled": 353,
-  "fitted_in": 353
+  "rescaled": 365,
+  "fitted_in": 359
  }
 }

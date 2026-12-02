@@ -5,25 +5,23 @@
  "sha256": "7ff0dc64b3f0e71a8701ae59f810845151e31751c20379d3ec21defdea8b0305",
  "textures": {
   "looked_up": 19,
-  "drawn": 66,
+  "drawn": 62,
   "by_tier": {
    "addon": 17,
    "default": 2
   },
   "free_by_tier": {
-   "addon": 63,
+   "addon": 60,
    "default": 2
   },
-  "nearest_photo": [
-   "models/player/slow/jamis/mkvsdcu/catwoman/slow_catwoman_metal"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 3,
   "by_tier": {
    "category": 1,
    "default": 1,
-   "fallback": 1
+   "map": 1
   }
  },
  "sounds": {
@@ -51,7 +49,7 @@
  },
  "gameplay": {
   "findings": {
-   "class_unsupported": 2,
+   "class_unsupported": 1,
    "filter_dangling": 4,
    "player_input": 2
   },
@@ -62,18 +60,14 @@
   },
   "classes": {
    "approximated": 1,
-   "ignored": 2,
-   "implemented": 18
+   "ignored": 1,
+   "implemented": 19
   }
  },
  "lists": {
   "textures_unmapped": [],
-  "textures_flat": [
-   "models/player/gw0a0/glados/black"
-  ],
-  "models_unmapped": [
-   "mortarsynth.mdl"
-  ],
+  "textures_flat": [],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [
@@ -85,7 +79,6 @@
    "gum/mappby"
   ],
   "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_glock (approximated)",
    "player_input:addoutput targetname x556",
    "player_input:setdamagefilter x1"
@@ -93,18 +86,18 @@
  },
  "counts": {
   "textures_unmapped": 0,
-  "textures_flat": 1,
-  "models_unmapped": 1,
+  "textures_flat": 0,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 1,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
  "prop_fit": {
-  "unmeasured": 2,
+  "unmeasured": 4,
   "fits": 2
  }
 }

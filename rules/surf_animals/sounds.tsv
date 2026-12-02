@@ -1,0 +1,4 @@
+# Map tier (airdrift-maps-art-1): Kenney stand-ins (CC0) for sounds with no free equivalent; an empty id = silence (music and voices).
+^admin_plugin/booom\.wav$	button	Kenney Interface Sounds	https://kenney.nl/assets/interface-sounds	Kenney	CC0-1.0
+^admin_plugin/funny/dude_videogamesdont\.wav$					
+^ambient/animal/dog5\.wav$	amb_night	Gamespice audio stock ambience (synthesised)	https://github.com/gamespice-platform/audio	Gamespice (audio authors)	CC0-1.0

@@ -5,25 +5,21 @@
  "sha256": "4dddcee0d3812c5207252b5d555414fefb09c25668292e4509c5f2eb782c1cdb",
  "textures": {
   "looked_up": 120,
-  "drawn": 248,
+  "drawn": 218,
   "by_tier": {
    "addon": 104,
    "default": 12,
-   "fallback": 4
+   "map": 4
   },
   "free_by_tier": {
-   "addon": 237,
+   "addon": 207,
    "default": 11
   },
   "nearest_photo": [
    "brest/models/edited/urban_trees_barks01",
-   "foliage/rock04",
-   "foliage/rock04a",
+   "concrete/tnnl_w12c2_no-trim",
    "gravematerials/egypt/grave_dirtgrass_blend",
    "ground/alex_grass_05",
-   "metal/standin_car",
-   "metal/standin_trailer",
-   "models/cliffs/rocks02",
    "models/foliage/leaves01_green",
    "models/foliage/leaves01_orange",
    "models/foliage/leaves01_red",
@@ -32,17 +28,12 @@
    "models/foliage/leaves02_red",
    "models/foliage/tree05_diffuse",
    "models/foliage/tree10_diffuse",
-   "models/props/de_nuke/crate_extralarge",
    "models/props/de_train/barrel01",
    "models/props/de_train/pallet_barrels",
-   "models/props/generated_prop/c_marble_jang_10",
    "models/props_foliage/ah_bark_shee001",
    "models/props_foliage/ah_foliage_sheet001",
    "models/props_foliage/arbre01",
    "models/props_foliage/arbrefallen01",
-   "models/props_foliage/bush",
-   "models/props_foliage/coastrock02",
-   "models/props_foliage/oak_tree01",
    "models/props_foliage/tree_deciduous_01a_branches",
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_foliage/tree_pine_cards_01",
@@ -53,8 +44,6 @@
    "models/props_stalkyard/stalkyard_crate2",
    "models/props_stalkyard/stalkyard_crate_tarp2",
    "models/props_swamp/buttress_leaves",
-   "models/props_xen/cave_assets/props_flowstones/xen_flowstone",
-   "models/props_xen/cave_assets/props_flowstones/xen_flowstone_wallpanel_3",
    "models/props_xen/foliage/swamp_tree/bark",
    "models/props_xen/foliage/swamp_tree/tendrils",
    "models/props_xen/foliage/swamp_tree/vine",
@@ -62,10 +51,6 @@
    "models/props_xen/instances/c4a1b-island-b1/models/props_zen/foliage/swamp_tree/fruit2",
    "models/props_xen/instances/c4a1b-island-b1/models/props_zen/foliage/swamp_tree/fruit3",
    "models/props_xen/instances/c4a1b-island-b1/models/props_zen/foliage/swamp_tree/fruit4",
-   "models/props_xen/rocks/jaggedrock_set01",
-   "models/props_xen/rocks/rockface_set01",
-   "models/props_xen/rocks/xen_nihil_rock_001c_prop",
-   "models/props_xen/rocks/xen_nihil_rock_floor_001a_prop",
    "models/props_zen/foliage/swamp_tree/fruit2",
    "models/props_zen/foliage/swamp_tree/fruit3",
    "models/props_zen/foliage/swamp_tree/fruit4",
@@ -74,9 +59,6 @@
    "models/skyrim/cliffs/mountainslab01",
    "models/skyrim/cliffs/mountainslab02",
    "models/trees/good_trees/jn_falltree_bark_01",
-   "models/z-o-m-b-i-e/stalker/wood/wood_board_02",
-   "models/z-o-m-b-i-e/stalker/wood/wood_collect",
-   "models/z-o-m-b-i-e/stalker/wood/wood_spil_1_old",
    "nature/blend_grassdirtleaves01",
    "tony/blendrockgrass_detail",
    "xen/blend_c4a1b_xen_rock_wall09a_d_xen_swamp_grass_01a_diff"
@@ -87,7 +69,7 @@
   "by_tier": {
    "category": 4,
    "default": 94,
-   "fallback": 12,
+   "map": 12,
    "skybox": 11
   }
  },
@@ -127,27 +109,9 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "AMPTEXTURES/TEXTURE2",
-   "AMPTEXTURES/TEXTURE3",
-   "MATERIALS/TOOLS/TOOLSNODRAW",
-   "SHIROKO/OT_TROPICFALL"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
-  "models_unmapped": [
-   "antosha/flow/name.mdl",
-   "antosha/pivo.mdl",
-   "antosha/pivo2.mdl",
-   "fragmodels/gnubbel.mdl",
-   "fragmodels/gnubbel4.mdl",
-   "fragmodels/gnubbel4x3.mdl",
-   "props/antenaprop.mdl",
-   "props/serzsurf.mdl",
-   "props_xen/c4a1b/b_lowerswamp092.mdl",
-   "props_xen/crystals/watercrystal01.mdl",
-   "props_xen/hub/rootcage03.mdl",
-   "z-o-m-b-i-e/st/fishers/st_mostik_03.mdl"
-  ],
+  "models_unmapped": [],
   "sounds_unmapped": [],
   "classes_unmapped": [],
   "keys_unmapped": [],
@@ -160,9 +124,9 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 4,
+  "textures_unmapped": 0,
   "textures_flat": 0,
-  "models_unmapped": 12,
+  "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 0,
@@ -172,10 +136,10 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 236,
-  "fitted_in": 32,
+  "rescaled": 363,
+  "fitted_in": 39,
   "rescaled_upright": 38,
-  "fits": 653,
+  "fits": 642,
   "boxed": 6,
   "unmeasured": 70
  }

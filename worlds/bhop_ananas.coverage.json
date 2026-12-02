@@ -5,20 +5,20 @@
  "sha256": "2900ea5e9657e6704ed23c135cb21562949c06ad78962b171b61a203c55bc97f",
  "textures": {
   "looked_up": 79,
-  "drawn": 82,
+  "drawn": 73,
   "by_tier": {
    "addon": 64,
    "default": 13,
-   "fallback": 2
+   "map": 2
   },
   "free_by_tier": {
-   "addon": 74,
+   "addon": 65,
    "default": 8
   },
   "nearest_photo": [
    "nature/blendmilground004_rock2",
    "nature/blendmilground004_rock2b",
-   "wood/standin_piling"
+   "realworldtextures/walls/traditionalblue"
   ]
  },
  "models": {
@@ -55,7 +55,7 @@
   "findings": {
    "class_unsupported": 1,
    "filter_dangling": 2,
-   "input_unimplemented": 2,
+   "input_unimplemented": 1,
    "player_input": 2,
    "target_dangling": 1
   },
@@ -72,10 +72,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "CS_ITALY/IVY01",
-   "CS_ITALY/IVY05A"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -90,7 +87,6 @@
    "trigger_multiple.OnStartTouch->strip"
   ],
   "inputs_unimplemented": [
-   "game_player_equip.Use",
    "player_speedmod.ModifySpeed"
   ],
   "surfaces_opaque": [
@@ -98,23 +94,22 @@
   ],
   "gameplay_lost": [
    "class_unsupported:player_speedmod (approximated)",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:player_speedmod.ModifySpeed",
    "player_input:addoutput targetname x366",
    "player_input:setdamagefilter x1"
   ]
  },
  "counts": {
-  "textures_unmapped": 2,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 4,
   "links_unresolved": 1,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 1,
-  "gameplay_lost": 5
+  "gameplay_lost": 4
  },
  "prop_fit": {}
 }
