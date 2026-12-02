@@ -23,7 +23,7 @@ IDS=("$@")
 [ ${#IDS[@]} -gt 0 ] || mapfile -t IDS < <(cd "$HERE/worlds" && ls -- *.coverage.json 2>/dev/null | sed 's/\.coverage\.json$//')
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$OUT"
-staged=0; refused=()
+staged=0; refused=(); STAGED=()
 for id in "${IDS[@]}"; do
     w="$HERE/worlds/$id"
     if [ ! -f "$w.json" ] || [ ! -f "$w.bin" ] || [ ! -d "$HERE/maps/$id" ]; then
@@ -50,7 +50,7 @@ PY
 import json, sys
 lic = json.load(open(sys.argv[1])).get("licence", {})
 for t in lic.get("textures", []):
-    f = t.get("fallback_file") or ""
+    f = t.get("fallback_file") or t.get("file") or ""
     if f:
         print(f)
 PY
@@ -71,7 +71,7 @@ lic_path = os.path.join(pack, "licence.json")
 entries = json.load(open(lic_path))
 pre = "worlds/%s/" % mid
 for t in json.load(open(world)).get("licence", {}).get("textures", []):
-    f = t.get("fallback_file")
+    f = t.get("fallback_file") or t.get("file")
     if f and os.path.isfile(os.path.join(pack, pre + f)):
         entries.append({"paths": [pre + f], "licence": t["licence"], "author": t["author"], "url": t["url"],
                         "title": "%s (%s)" % (t.get("generic") or os.path.basename(f), t.get("source", ""))})
@@ -89,7 +89,9 @@ PY
     # An `.import` marker names the importing project's .godot cache, absent from a delivered pack.
     find "$OUT/$id" -name '*.import' -delete
     [ ! -e "$OUT/$id/textures" ] || { echo "stage_packs: $id: a source textures/ folder reached the pack" >&2; exit 1; }
-    staged=$((staged + 1))
+    staged=$((staged + 1)); STAGED+=("$id")
 done
+# The shared publish gates (gs-map-convert): no source texture or .import marker in a pack, (check_credits is not wired: this repo has no zones/ and its worlds carry no credit, 162 mismatches).
+[ ${#STAGED[@]} -eq 0 ] || python3 -I "$HERE/tools/check_packs.py" "$OUT" "${STAGED[@]}"
 echo "stage_packs: $staged staged in $OUT, ${#refused[@]} not staged${refused[*]:+: ${refused[*]}}"
 [ "$staged" -gt 0 ]
