@@ -70,10 +70,14 @@ pack, mid, world, store = sys.argv[1:]
 lic_path = os.path.join(pack, "licence.json")
 entries = json.load(open(lic_path))
 pre = "worlds/%s/" % mid
+# The site wants an http(s) link: a texture drawn in code (glass, water, flat) names its source file instead, so link the repo.
+link = lambda u: u if str(u or "").startswith("http") else "https://github.com/zees-games/airdrift-maps"
+for e in entries:
+    e["url"] = link(e.get("url"))
 for t in json.load(open(world)).get("licence", {}).get("textures", []):
     f = t.get("fallback_file") or t.get("file")
     if f and os.path.isfile(os.path.join(pack, pre + f)):
-        entries.append({"paths": [pre + f], "licence": t["licence"], "author": t["author"], "url": t["url"],
+        entries.append({"paths": [pre + f], "licence": t["licence"], "author": t["author"], "url": link(t.get("url")),
                         "title": "%s (%s)" % (t.get("generic") or os.path.basename(f), t.get("source", ""))})
 models = os.path.join(pack, pre + "models")
 for dp, dn, fn in os.walk(models):
