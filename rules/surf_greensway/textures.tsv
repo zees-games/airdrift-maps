@@ -1,0 +1,11 @@
+# Map tier (airdrift-maps-unmapped-art-1): Kenney Prototype Textures (CC0), the same free sets cp-orange-x3 uses.
+/fade	pbr_kenney_prototype_dark_01	
+/fade_dark	pbr_kenney_prototype_dark_01	
+/invisible_but_really_invisible_for_real	pbr_kenney_prototype_dark_01	
+/mapbounds	pbr_kenney_prototype_dark_01	
+/mapbounds_b	pbr_kenney_prototype_dark_01	
+/mapbounds_c	pbr_kenney_prototype_dark_01	
+env/backdrop/backdrop_trees_a	pbr_kenney_prototype_dark_01	
+ksf/ksf_banner_clean	pbr_kenney_prototype_light_02	
+special_thanks	pbr_kenney_prototype_light_02	
+models/props/generated_prop/black	pbr_kenney_prototype_dark_01	

@@ -9,7 +9,7 @@
   "by_tier": {
    "addon": 34,
    "default": 6,
-   "fallback": 12
+   "map": 12
   },
   "free_by_tier": {
    "addon": 34,
@@ -60,32 +60,14 @@
   "unresolved": 0
  },
  "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
+  "findings": {},
+  "severity": {},
   "classes": {
-   "ignored": 1,
-   "implemented": 25
+   "implemented": 26
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_JUMPBLOCK_MULTI_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_JUMPSIDES_MULTI_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_LASERTHINGS_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_MAPBYTRAIL_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_MAPBY_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY2_MAP_SIGN_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_BLUE_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_GREEN_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_MULTI_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_PURPLE_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_RED_1",
-   "HAMMER TEXTURES/EAZY2/31_EAZY_WEB_YELLOW_1"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -101,12 +83,10 @@
   "links_unresolved": [],
   "inputs_unimplemented": [],
   "surfaces_opaque": [],
-  "gameplay_lost": [
-   "class_unsupported:point_viewcontrol (ignored)"
-  ]
+  "gameplay_lost": []
  },
  "counts": {
-  "textures_unmapped": 12,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
@@ -115,7 +95,7 @@
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 1
+  "gameplay_lost": 0
  },
  "prop_fit": {}
 }

@@ -9,7 +9,7 @@
   "by_tier": {
    "addon": 20,
    "default": 2,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
    "addon": 20,
@@ -72,7 +72,7 @@
  "gameplay": {
   "findings": {
    "class_unsupported": 2,
-   "input_unimplemented": 6,
+   "input_unimplemented": 3,
    "target_dangling": 5,
    "volume_follows": 4,
    "volume_key_unread": 1
@@ -85,14 +85,12 @@
    "volume_key_unread": "unsupported"
   },
   "classes": {
-   "approximated": 7,
-   "implemented": 31
+   "approximated": 3,
+   "implemented": 35
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "YEAR3000/TELEPORT"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -127,11 +125,8 @@
    "prop_physics.OnBreak->"
   ],
   "inputs_unimplemented": [
-   "filter_activator_team.TestActivator",
    "func_areaportal.Open",
-   "func_button.Press",
    "func_water_analog.Open",
-   "game_player_equip.Use",
    "point_spotlight.LightOff"
   ],
   "surfaces_opaque": [
@@ -140,26 +135,23 @@
   "gameplay_lost": [
    "class_unsupported:func_areaportal (approximated)",
    "class_unsupported:path_track (approximated)",
-   "input_unimplemented:filter_activator_team.TestActivator",
    "input_unimplemented:func_areaportal.Open",
-   "input_unimplemented:func_button.Press",
    "input_unimplemented:func_water_analog.Open",
-   "input_unimplemented:game_player_equip.Use",
    "input_unimplemented:point_spotlight.LightOff",
    "volume_key_unread:func_water_analog.movedistance=270"
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
   "classes_unmapped": 0,
   "keys_unmapped": 19,
   "links_unresolved": 6,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 1,
-  "gameplay_lost": 9
+  "gameplay_lost": 6
  },
  "prop_fit": {
   "unmeasured": 114,

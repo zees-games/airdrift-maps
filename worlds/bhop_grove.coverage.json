@@ -5,17 +5,16 @@
  "sha256": "96a3f34b23920681bbe4f628d9f4b6358cfc58bac45959432132ea1a4d561a71",
  "textures": {
   "looked_up": 4,
-  "drawn": 11,
+  "drawn": 10,
   "by_tier": {
    "addon": 3,
-   "fallback": 1
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 10,
+   "addon": 9,
    "default": 1
   },
   "nearest_photo": [
-   "models/cliffs/rocks02",
    "models/props_foliage/ah_foliage_sheet001",
    "props/pinetrees/bark_001",
    "props/pinetrees/bark_01",
@@ -64,9 +63,7 @@
   }
  },
  "lists": {
-  "textures_unmapped": [
-   "LEGO3/MAPBY"
-  ],
+  "textures_unmapped": [],
   "textures_flat": [],
   "models_unmapped": [],
   "sounds_unmapped": [],
@@ -80,7 +77,7 @@
   ]
  },
  "counts": {
-  "textures_unmapped": 1,
+  "textures_unmapped": 0,
   "textures_flat": 0,
   "models_unmapped": 0,
   "sounds_unmapped": 0,
