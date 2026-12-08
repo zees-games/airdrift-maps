@@ -6,6 +6,24 @@ Every map is somebody else's work, made for the genre years ago and imported so 
 
 Combat surf maps (deathmatch to fight on, not a course to time) live in fc-surf-dm-maps instead.
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Maps (`maps.json`) | 79 |  |
+
 ## Why the maps are not in the game
 
 A player joining a server downloads only the map that is running. Each map is published as its own signed pack, `gamemann/<map id>`, and the game fetches the one it needs on a map change. Keeping the maps here means a map can be added, fixed or withdrawn without a game release, and a clone of the game stays small.
