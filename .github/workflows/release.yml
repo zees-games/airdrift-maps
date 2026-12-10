@@ -10,7 +10,7 @@ on:
 
 jobs:
     release:
-        uses: gamespice-platform/ci/.github/workflows/release-maps.yml@v1.2.6
+        uses: gamespice-platform/ci/.github/workflows/release-maps.yml@v1.4.9
         permissions:
             contents: write
         with:
