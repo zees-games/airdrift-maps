@@ -1171,17 +1171,23 @@
    "kind": "START",
    "track": 0,
    "min": [
-    3424,
-    153,
-    -1616
+    3144,
+    6472,
+    10048
    ],
    "max": [
-    3936,
-    393,
-    -1104
+    3656,
+    6712,
+    10560
    ],
    "inflated": false,
-   "comment": "box around the first spawn point"
+   "destination": [
+    3400.0,
+    6617.0,
+    10304.0
+   ],
+   "destination_yaw": 0.0,
+   "comment": "box around the spawn the importer starts a run at"
   },
   {
    "kind": "END",
@@ -1231,7 +1237,7 @@
     10304.0
    ],
    "destination_yaw": 0.0,
-   "comment": "the spawn for main; through the teleport it stands in"
+   "comment": "the spawn for main"
   },
   {
    "kind": "RESPAWN",
@@ -16345,13 +16351,7 @@
     384.0,
     -1312.0
    ],
-   "inflated": true,
-   "destination": [
-    3400.0,
-    6617.0,
-    10304.0
-   ],
-   "destination_yaw": 0.0
+   "inflated": true
   },
   {
    "kind": "RESPAWN",
@@ -16366,13 +16366,7 @@
     6576.0,
     10448.0
    ],
-   "inflated": true,
-   "destination": [
-    3400.0,
-    6617.0,
-    10304.0
-   ],
-   "destination_yaw": 0.0
+   "inflated": true
   },
   {
    "kind": "RESPAWN",

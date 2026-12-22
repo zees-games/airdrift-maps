@@ -2985,14 +2985,14 @@
    "kind": "START",
    "track": 0,
    "min": [
-    9536,
-    528,
-    -12636
+    9744,
+    472,
+    -12364
    ],
    "max": [
-    10048,
-    768,
-    -12124
+    10256,
+    712,
+    -11852
    ],
    "inflated": false,
    "destination": [
@@ -3001,22 +3001,22 @@
     -12108.0
    ],
    "destination_yaw": 180.0,
-   "comment": "box around the first spawn point"
+   "comment": "box around the spawn the importer starts a run at"
   },
   {
    "kind": "END",
    "track": 0,
    "min": [
-    -1856.0,
+    -1872.0,
     4992.0,
-    -11616.0
+    -11632.0
    ],
    "max": [
-    11072.0,
-    6640.0,
-    -8384.0
+    -1776.0,
+    5216.0,
+    -11536.0
    ],
-   "inflated": false,
+   "inflated": true,
    "comment": "the trigger_teleport aimed at `endroom`"
   },
   {
@@ -3033,29 +3033,6 @@
     -11536.0
    ],
    "inflated": true,
-   "destination": [
-    10240.0,
-    6956.0,
-    -9217.64
-   ],
-   "destination_yaw": -90.0,
-   "comment": "the finish trigger sends on to endroom",
-   "finish": true
-  },
-  {
-   "kind": "TELEPORT",
-   "track": 0,
-   "min": [
-    9408.0,
-    6400.0,
-    -10048.0
-   ],
-   "max": [
-    11072.0,
-    6640.0,
-    -8384.0
-   ],
-   "inflated": false,
    "destination": [
     10240.0,
     6956.0,
@@ -11774,6 +11751,27 @@
    "kind": "RESPAWN",
    "track": 0,
    "min": [
+    9408.0,
+    6400.0,
+    -10048.0
+   ],
+   "max": [
+    11072.0,
+    6640.0,
+    -8384.0
+   ],
+   "inflated": false,
+   "destination": [
+    10240.0,
+    6956.0,
+    -9217.64
+   ],
+   "destination_yaw": -90.0
+  },
+  {
+   "kind": "RESPAWN",
+   "track": 0,
+   "min": [
     9504.0,
     6656.0,
     -9760.0
@@ -11797,8 +11795,8 @@
  },
  "teleport_audit": {
   "teleports": 264,
-  "pits": 260,
-  "claimed": 4,
+  "pits": 261,
+  "claimed": 3,
   "broken": []
  },
  "respawn_volumes": [
@@ -23392,6 +23390,34 @@
     -790.0,
     13300.0,
     4978.0
+   ]
+  },
+  {
+   "min": [
+    9408.0,
+    8384.0,
+    6400.0
+   ],
+   "max": [
+    11072.0,
+    10048.0,
+    6640.0
+   ],
+   "inflated": false,
+   "hung": false,
+   "cleared": false,
+   "trimmed": false,
+   "stood": false,
+   "track": 0,
+   "original_min": [
+    9408.0,
+    8384.0,
+    6400.0
+   ],
+   "original_max": [
+    11072.0,
+    10048.0,
+    6640.0
    ]
   },
   {
