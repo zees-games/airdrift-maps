@@ -5,17 +5,47 @@
  "sha256": "02ce9a7f3716374cd79d62d0552d4170175d51073f0be90f010c07725cc70aac",
  "textures": {
   "looked_up": 173,
-  "drawn": 158,
+  "drawn": 153,
   "by_tier": {
-   "addon": 120,
-   "default": 34,
-   "map": 19
+   "addon": 102,
+   "default": 43,
+   "map": 28
   },
   "free_by_tier": {
-   "addon": 116,
-   "default": 42
+   "addon": 126,
+   "default": 23
   },
   "nearest_photo": [
+   "building_template/building_template005a",
+   "cs_havana/tunnelplaster02",
+   "customs/glas/milchglas glastextur",
+   "customs/surf_vegetables/arrow_back",
+   "customs/surf_vegetables/cabbage",
+   "customs/surf_vegetables/cabbage3",
+   "customs/surf_vegetables/cabwall",
+   "customs/surf_vegetables/carrot",
+   "customs/surf_vegetables/coley/cucumberslice",
+   "customs/surf_vegetables/coley/cucumbertexture",
+   "customs/surf_vegetables/coley/greenplastictiles",
+   "customs/surf_vegetables/gemuese",
+   "customs/surf_vegetables/holzleiter",
+   "customs/surf_vegetables/icecreamlock/colormoss",
+   "customs/surf_vegetables/mushrooms/mush",
+   "customs/surf_vegetables/mushrooms/mush1",
+   "customs/surf_vegetables/mushrooms/mush2",
+   "customs/surf_vegetables/mushrooms/mushroom",
+   "customs/surf_vegetables/mushrooms/veg_mush_wall",
+   "customs/surf_vegetables/peagreen",
+   "customs/surf_vegetables/peapod",
+   "customs/surf_vegetables/pepper",
+   "customs/surf_vegetables/spinach",
+   "customs/surf_vegetables/squash1",
+   "customs/surf_vegetables/stage_squash",
+   "icecreamlock/leek/leek",
+   "icecreamlock/leek/quantex",
+   "icecreamlock/leek/scroptrans",
+   "icecreamlock/lody",
+   "models/weapons/w_models/kimber/finished",
    "nature/blendgrassgravel002a"
   ]
  },
@@ -113,10 +143,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "de_train/train_bombsite_arrow_01",
-   "de_train/train_bombsite_arrow_02"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "player_input:addoutput targetname x9",
    "player_input:setdamagefilter x7"
@@ -131,14 +158,15 @@
   "keys_unmapped": 14,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "unmeasured": 57,
-  "fits": 144,
-  "rescaled": 132,
+  "unmeasured": 33,
+  "rescaled": 125,
+  "fits": 175,
   "rescaled_upright": 24,
-  "fitted_in": 4
+  "fitted_in": 4,
+  "boxed": 1
  }
 }
