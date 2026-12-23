@@ -1,2 +1,25 @@
 # Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
 nature/ice	pbr_kenney_prototype_light_02	
+# neon/* is black with bright coloured 2x2 grid or brick lines: a lined tile (a grid stays a grid) or brick, tinted by the line colour.
+neon/greengrid	pbr_Tiles106	0,1,0
+neon/redgrid	pbr_Tiles106	1,0,0
+neon/bluegrid	pbr_Tiles106	0,0.4,1
+neon/yellowgrid	pbr_Tiles106	1,1,0
+neon/purplegrid	pbr_Tiles106	1,0,1
+neon/greentoblue	pbr_Tiles106	0,1,0
+neon/redtogreen	pbr_Tiles106	1,0,0
+neon/blacktored	pbr_Tiles106	1,0,0
+neon/bluetored	pbr_Tiles106	0,0.4,1
+neon/bluetored_wvt_patch	pbr_Tiles106	0,0.4,1
+neon/greenbrick	pbr_Bricks061	0,0.5,0
+neon/redbrick	pbr_Bricks061	0.5,0,0
+neon/bluebrick	pbr_Bricks061	0,0.15,0.45
+neon/yellowbrick	pbr_Bricks061	0.4,0.4,0
+neon/purplebrick	pbr_Bricks061	0.4,0,0.4
+# The nearest-photo picks drew a climbing wall floor, herringbone and checker paving where the original has concrete and coursed stone.
+concrete/concretefloor039a	pbr_Concrete036	0.767,0.772,0.788
+cs_italy/stonewall02	pbr_stone_wall_05	
+de_aztec/stonework05	pbr_Bricks084	
+# The two signs the nearest pick drew as walkway grating: a plain dark panel in the measured colour.
+text/information	pbr_Concrete036	0.26,0.3,0.34
+text/secrets	pbr_Concrete036	0.15,0.15,0.17

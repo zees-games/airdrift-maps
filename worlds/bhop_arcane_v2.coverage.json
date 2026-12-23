@@ -5,28 +5,66 @@
  "sha256": "caebb705cf814cabf202473c525b2a12d2726748dc5bad36a69748cec664c402",
  "textures": {
   "looked_up": 94,
-  "drawn": 120,
+  "drawn": 130,
   "by_tier": {
-   "addon": 74,
-   "default": 19,
-   "map": 1
+   "addon": 50,
+   "default": 23,
+   "map": 21
   },
   "free_by_tier": {
-   "addon": 108,
+   "addon": 116,
    "default": 12
   },
   "nearest_photo": [
+   "de_cbble/grounddirt",
    "models/de_dust/crates/crate_128x128",
+   "models/de_dust/crates/crate_128x128a",
+   "models/de_dust/crates/crate_128x128b",
    "models/de_dust/crates/crate_64x64",
+   "models/de_dust/crates/crate_64x64a",
    "models/de_dust/crates/crate_64x64b",
+   "models/de_dust/crates/crate_64x64c",
+   "models/de_dust/crates/crate_64x64d",
+   "models/de_dust/crates/crate_64x64g",
+   "models/de_dust/crates/crate_64x64h",
+   "models/de_dust/crates/crate_64x64i",
+   "models/de_dust/crates/crate_64x64j",
    "models/pi_shrub/pi_bush",
    "models/props/cs_militia/crate_extralargemill",
    "models/props/cs_militia/crate_extrasmallmil",
+   "models/props/cs_militia/fern01",
+   "models/props/cs_militia/tree_large_militia",
+   "models/props/cs_militia/trees1",
+   "models/props/cs_militia/trees1b",
+   "models/props/cs_militia/trees2",
+   "models/props/cs_militia/trees3",
+   "models/props/cs_militia/trees3b",
+   "models/props/de_inferno/largebushc",
+   "models/props/de_inferno/largebushc1",
+   "models/props/de_inferno/largebushd",
+   "models/props/de_inferno/largebushe",
+   "models/props/de_inferno/largebushf",
+   "models/props/de_inferno/largebushg",
+   "models/props/de_inferno/largebushh",
+   "models/props/de_inferno/largebushi",
+   "models/props/de_inferno/largebushj",
+   "models/props/de_inferno/tree_large",
    "models/props/de_tides/tides_light_streetlight",
+   "models/props_combine/tpballglow",
+   "models/props_combine/tprings_sheet",
    "models/props_foliage/tree_deciduous_01a_branches",
+   "models/props_foliage/tree_deciduous_01a_leaves",
    "models/props_foliage/tree_deciduous_01a_trunk",
    "models/props_foliage/tree_deciduous_cards_01",
+   "models/props_lab/powerbox001",
+   "models/weapons/w_models/w_eq_flashbang/w_eq_flashbang",
+   "models/weapons/w_models/w_mach_m249/w_mach_m249",
+   "models/weapons/w_models/w_pist_elite/w_pist_elite",
+   "models/weapons/w_models/w_snip_awp/w_snip_awp",
+   "models/weapons/w_models/w_snip_scout/w_snip_scout",
+   "nature/blendmilground008_2",
    "nature/blendmilground008_2_plants",
+   "nature/blendmilground008b_2",
    "nature/blendrockgrass"
   ]
  },
@@ -181,9 +219,10 @@
   "gameplay_lost": 18
  },
  "prop_fit": {
-  "rescaled": 268,
-  "boxed": 12,
-  "fits": 324,
-  "fitted_in": 11
+  "rescaled": 153,
+  "boxed": 9,
+  "fits": 437,
+  "fitted_in": 11,
+  "unmeasured": 2
  }
 }
