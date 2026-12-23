@@ -1,3 +1,15 @@
 # Map tier (airdrift-maps-art-1): Kenney Prototype Textures (CC0) for the textures no rule names; dark_01 for dark names, orange_03 for warm ones, light_02 otherwise.
 cs_italy/ivy01	pbr_kenney_prototype_light_02	
 cs_italy/ivy05a	pbr_kenney_prototype_light_02	
+# Picked against the original art (bhop_ananas refill): ashlar, sand plaster, plain concrete and upright planks.
+stone/stonewall050a	pbr_marble_01	
+dev/value30	pbr_floor_tiles_02	
+dev/valuesand20	pbr_clay_plaster	
+dev/valuesand50	pbr_plastered_wall	
+de_piranesi/marblefloor10	pbr_floor_tiles_02	
+concrete/concretewall001a	pbr_Concrete034	
+de_aztec/wood_plank_7	pbr_old_planks_02	
+dev/value70	pbr_Bricks024	
+skar/rainbowscroll	pbr_Concrete023	
+sprites/strider_blackball	pbr_black_painted_planks	
+icecreamlock/surfbrickgold	pbr_clay_plaster	

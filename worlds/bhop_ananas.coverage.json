@@ -4,15 +4,15 @@
  "map": "bhop_ananas",
  "sha256": "2900ea5e9657e6704ed23c135cb21562949c06ad78962b171b61a203c55bc97f",
  "textures": {
-  "looked_up": 79,
-  "drawn": 73,
+  "looked_up": 80,
+  "drawn": 72,
   "by_tier": {
-   "addon": 64,
+   "addon": 53,
    "default": 13,
-   "map": 2
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 65,
+   "addon": 62,
    "default": 8
   },
   "nearest_photo": [
@@ -22,8 +22,10 @@
   ]
  },
  "models": {
-  "looked_up": 0,
-  "by_tier": {}
+  "looked_up": 1,
+  "by_tier": {
+   "detail": 1
+  }
  },
  "sounds": {
   "looked_up": 0,
@@ -89,9 +91,7 @@
   "inputs_unimplemented": [
    "player_speedmod.ModifySpeed"
   ],
-  "surfaces_opaque": [
-   "sprites/strider_blackball"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:player_speedmod (approximated)",
    "input_unimplemented:player_speedmod.ModifySpeed",
@@ -108,7 +108,7 @@
   "keys_unmapped": 4,
   "links_unresolved": 1,
   "inputs_unimplemented": 1,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 4
  },
  "prop_fit": {}
