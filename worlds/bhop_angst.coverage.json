@@ -4,35 +4,28 @@
  "map": "bhop_angst",
  "sha256": "3f14c0326aca22d561193877b3c362b3c3af6dbbf9b66dc5cfab9d539f257d96",
  "textures": {
-  "looked_up": 81,
-  "drawn": 173,
+  "looked_up": 85,
+  "drawn": 175,
   "by_tier": {
    "addon": 50,
-   "default": 20,
-   "map": 11
+   "default": 21,
+   "map": 14
   },
   "free_by_tier": {
-   "addon": 133,
-   "default": 40
+   "addon": 114,
+   "default": 48
   },
   "nearest_photo": [
-   "models/bhop_overthinker/white_neon",
-   "models/bhop_overthinker/white_nop",
-   "proxychains/algetic_props/white_neon",
-   "proxychains/algetic_props/white_nop",
-   "proxychains/algetic_props/white_nop_low",
    "proxychains/angst_props/ivy_difuse",
-   "proxychains/angst_props/white",
-   "proxychains/angst_props/white_neon",
-   "proxychains/angst_props/white_unlit",
    "proxychains/kz_bhop_algetic/reflective_blend_normal_rock"
   ]
  },
  "models": {
-  "looked_up": 130,
+  "looked_up": 136,
   "by_tier": {
    "category": 28,
-   "default": 28,
+   "default": 29,
+   "detail": 5,
    "map": 74
   }
  },
@@ -135,8 +128,8 @@
  },
  "prop_fit": {
   "rescaled": 276,
-  "fitted_in": 126,
+  "fitted_in": 77,
   "boxed": 11,
-  "fits": 34
+  "fits": 83
  }
 }

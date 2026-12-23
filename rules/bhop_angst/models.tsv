@@ -1,7 +1,7 @@
 # Map tier (airdrift-maps-art-1): generic Kenney stand-ins (CC0) for map-author props with no free model; regex on the model path.
 ^props/bhop_overthinker/arrow\.mdl$	signpost	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^props/bhop_overthinker/bhop1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-^props/bhop_overthinker/collum1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^props/bhop_overthinker/collum1\.mdl$	lib/kenney_graveyard-kit_pillar-square	Kenney Graveyard Kit	https://kenney.nl/assets/graveyard-kit	Kenney	CC0-1.0
 ^proxychains/algetic_props/algetic_bhop06\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/algetic_props/algetic_portal\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/algetic_props/con4_coin\.mdl$	barrel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
@@ -17,7 +17,7 @@
 ^proxychains/angst_props/angst_triangle_256\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/angstbox\.mdl$	cardboard_box	Kenney Furniture Kit	https://kenney.nl/assets/furniture-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/angstgift\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-^proxychains/angst_props/bhop_green256\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^proxychains/angst_props/bhop_green256\.mdl$	lib/kenney_minigolf-kit_block	Kenney Minigolf Kit	https://kenney.nl/assets/minigolf-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/blackhole_full\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/blueen1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/blueen2\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
@@ -59,7 +59,7 @@
 ^proxychains/angst_props/labend1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/optisnacks\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/outofnames\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-^proxychains/angst_props/platform_256\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+^proxychains/angst_props/platform_256\.mdl$	lib/kenney_minigolf-kit_block	Kenney Minigolf Kit	https://kenney.nl/assets/minigolf-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/portal_square\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/ramp_end\.mdl$	rock	Kenney Nature Kit	https://kenney.nl/assets/nature-kit	Kenney	CC0-1.0
 ^proxychains/angst_props/secret_1\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
