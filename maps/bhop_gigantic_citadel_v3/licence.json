@@ -1,0 +1,24 @@
+[
+  {
+    "paths": [
+      ""
+    ],
+    "licence": "MIT",
+    "author": "TMC",
+    "url": "https://github.com/zees-games/airdrift-maps",
+    "title": "airdrift-maps (original content)"
+  },
+  {
+    "paths": [
+      "bhop_gigantic_citadel_v3",
+      "textures/",
+      "worlds/bhop_gigantic_citadel_v3/"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Bhop Gigantic Citadel V3",
+    "author": "teh_grave",
+    "source_url": "https://gamebanana.com/mods/125120",
+    "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+  }
+]

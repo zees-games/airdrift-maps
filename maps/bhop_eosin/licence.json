@@ -1,0 +1,24 @@
+[
+  {
+    "paths": [
+      ""
+    ],
+    "licence": "MIT",
+    "author": "TMC",
+    "url": "https://github.com/zees-games/airdrift-maps",
+    "title": "airdrift-maps (original content)"
+  },
+  {
+    "paths": [
+      "bhop_eosin",
+      "textures/",
+      "worlds/bhop_eosin/"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Bhop Eosin",
+    "author": "Aviv",
+    "source_url": "https://gamebanana.com/mods/124954",
+    "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+  }
+]

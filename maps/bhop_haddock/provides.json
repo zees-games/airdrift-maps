@@ -1,0 +1,20 @@
+{
+    "schema": 1,
+    "title": "Bhop Haddock",
+    "kinds": [
+        "map"
+    ],
+    "games": [
+        "gamemann/game-airdrift"
+    ],
+    "entries": [
+        {
+            "kind": "map",
+            "id": "bhop_haddock",
+            "name": "Bhop Haddock",
+            "scene": "bhop_haddock.json",
+            "map_kind": "bhop"
+        }
+    ],
+    "collection": "airdrift-maps"
+}

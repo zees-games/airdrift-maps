@@ -164,6 +164,17 @@
  },
  {
   "paths": [
+   "maps/bhop_eosin"
+  ],
+  "licence": "CC-BY-NC-ND-4.0",
+  "exception": "credited-community-map",
+  "title": "Bhop Eosin",
+  "author": "Aviv",
+  "source_url": "https://gamebanana.com/mods/124954",
+  "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+ },
+ {
+  "paths": [
    "maps/bhop_epiphany"
   ],
   "licence": "CC-BY-NC-ND-4.0",
@@ -204,6 +215,17 @@
   "title": "Bhop Exodus",
   "author": "Aoki",
   "source_url": "https://gamebanana.com/mods/124977",
+  "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+ },
+ {
+  "paths": [
+   "maps/bhop_focus_v2"
+  ],
+  "licence": "CC-BY-NC-ND-4.0",
+  "exception": "credited-community-map",
+  "title": "Bhop Focus V2",
+  "author": "BLENDIE",
+  "source_url": "https://gamebanana.com/mods/125048",
   "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
  },
  {
@@ -252,6 +274,17 @@
  },
  {
   "paths": [
+   "maps/bhop_gigantic_citadel_v3"
+  ],
+  "licence": "CC-BY-NC-ND-4.0",
+  "exception": "credited-community-map",
+  "title": "Bhop Gigantic Citadel V3",
+  "author": "teh_grave",
+  "source_url": "https://gamebanana.com/mods/125120",
+  "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+ },
+ {
+  "paths": [
    "maps/bhop_grove"
   ],
   "licence": "none stated",
@@ -259,6 +292,17 @@
   "title": "Bhop Grove",
   "author": "Tony Montana",
   "source_url": "https://gamebanana.com/mods/125167",
+  "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+ },
+ {
+  "paths": [
+   "maps/bhop_haddock"
+  ],
+  "licence": "CC-BY-NC-ND-4.0",
+  "exception": "credited-community-map",
+  "title": "Bhop Haddock",
+  "author": "HaddocK",
+  "source_url": "https://gamebanana.com/mods/125175",
   "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
  },
  {
@@ -422,7 +466,7 @@
   "licence": "none stated",
   "exception": "credited-community-map",
   "title": "Bhop Sqee",
-  "author": "sQee, QuiSt, KorYouZ, l\u00f3lmarcel, dawn, Ray-on.NoOb, nairda",
+  "author": "sQee, QuiSt, KorYouZ, lólmarcel, dawn, Ray-on.NoOb, nairda",
   "source_url": "https://gamebanana.com/mods/126077",
   "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
  },

@@ -1,0 +1,24 @@
+[
+  {
+    "paths": [
+      ""
+    ],
+    "licence": "MIT",
+    "author": "TMC",
+    "url": "https://github.com/zees-games/airdrift-maps",
+    "title": "airdrift-maps (original content)"
+  },
+  {
+    "paths": [
+      "bhop_focus_v2",
+      "textures/",
+      "worlds/bhop_focus_v2/"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Bhop Focus V2",
+    "author": "BLENDIE",
+    "source_url": "https://gamebanana.com/mods/125048",
+    "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+  }
+]

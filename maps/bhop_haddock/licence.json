@@ -1,0 +1,24 @@
+[
+  {
+    "paths": [
+      ""
+    ],
+    "licence": "MIT",
+    "author": "TMC",
+    "url": "https://github.com/zees-games/airdrift-maps",
+    "title": "airdrift-maps (original content)"
+  },
+  {
+    "paths": [
+      "bhop_haddock",
+      "textures/",
+      "worlds/bhop_haddock/"
+    ],
+    "licence": "CC-BY-NC-ND-4.0",
+    "exception": "credited-community-map",
+    "title": "Bhop Haddock",
+    "author": "HaddocK",
+    "source_url": "https://gamebanana.com/mods/125175",
+    "removal_contact": "https://github.com/zees-games/airdrift-maps/issues"
+  }
+]
